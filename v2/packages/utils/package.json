@@ -1,6 +1,6 @@
 {
   "name": "@chain-registry/utils",
-  "version": "2.0.289",
+  "version": "2.0.290",
   "description": "Chain Registry Utils",
   "author": "Dan Lynch <pyramation@gmail.com>",
   "homepage": "https://github.com/hyperweb-io/chain-registry",
@@ -34,7 +34,7 @@
   "dependencies": {
     "@chain-registry/types": "^2.0.289",
     "bignumber.js": "9.1.2",
-    "chain-registry": "^2.0.289",
+    "chain-registry": "^2.0.290",
     "sha.js": "^2.4.11"
   },
   "keywords": [
