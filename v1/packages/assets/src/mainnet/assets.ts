@@ -81,6 +81,7 @@ import _kava from './kava';
 import _kimanetwork from './kimanetwork';
 import _konstellation from './konstellation';
 import _kopi from './kopi';
+import _kripton from './kripton';
 import _kujira from './kujira';
 import _kyve from './kyve';
 import _lava from './lava';
@@ -155,6 +156,7 @@ import _symphony from './symphony';
 import _synternet from './synternet';
 import _tail from './tail';
 import _taketitan from './taketitan';
+import _tatcoin from './tatcoin';
 import _teritori from './teritori';
 import _terra from './terra';
 import _terra2 from './terra2';
@@ -171,6 +173,6 @@ import _xrplevm from './xrplevm';
 import _zenrock from './zenrock';
 import _zigchain from './zigchain'
 
-const assets: AssetList[] = [_ethereum,_namada,_penumbra,_solana,_aaronetwork,_agoric,_aioz,_akash,_allora,_amitis,_andromeda,_archway,_arkeo,_arkh,_assetmantle,_atomone,_aura,_axelar,_babylon,_bandchain,_beezee,_bitbadges,_bitcanna,_bitsong,_bitway,_blakiston,_blg24,_bluzelle,_canto,_carbon,_celestia,_chain4energy,_cheqd,_chihuahua,_cifer,_composable,_conscious,_coreum,_cosmoshub,_crescent,_cronos,_cryptoorgchain,_decentr,_desmos,_divine,_doravota,_dungeon,_dydx,_dymension,_echelon,_empowerchain,_epix,_fandomchain,_fetchhub,_firmachain,_furya,_galaxy,_gateway,_genesisl1,_gitopia,_gnodi,_gonka,_gravitybridge,_haqq,_hazinachain,_hippoprotocol,_humans,_hyve,_impacthub,_imversed,_initia,_injective,_intento,_irisnet,_jackal,_joltify,_juno,_kava,_kimanetwork,_konstellation,_kopi,_kujira,_kyve,_lava,_likecoin,_lombardledger,_lorenzo,_lumen,_lumera,_lumnetwork,_luxa,_mande,_manifest,_mantrachain,_medasdigital,_meme,_migaloo,_mirage,_mtgbp,_mucoin,_neutaro,_neutron,_neutronx,_nibiru,_nim,_noble,_nolus,_nomic,_nvnmchain,_nyx,_okexchain,_optio,_oraichain,_osmosis,_panacea,_passage,_paxi,_persistence,_planq,_point,_provenance,_pundix,_pylons,_qfs,_qie,_quicksilver,_qwoyn,_realio,_regen,_ritbit,_rizon,_safrochain,_saga,_scorum,_secretnetwork,_seda,_sei,_self,_sentinel,_sge,_shareledger,_shentu,_shido,_sidechain,_sifchain,_sommelier,_source,_sovr,_stratos,_stride,_sunrise,_symphony,_synternet,_tail,_taketitan,_teritori,_terra,_terra2,_thejaynetwork,_titan,_turkchain,_unification,_uptick,_wolochain,_xion,_xpex,_xpla,_xrplevm,_zenrock,_zigchain];
+const assets: AssetList[] = [_ethereum,_namada,_penumbra,_solana,_aaronetwork,_agoric,_aioz,_akash,_allora,_amitis,_andromeda,_archway,_arkeo,_arkh,_assetmantle,_atomone,_aura,_axelar,_babylon,_bandchain,_beezee,_bitbadges,_bitcanna,_bitsong,_bitway,_blakiston,_blg24,_bluzelle,_canto,_carbon,_celestia,_chain4energy,_cheqd,_chihuahua,_cifer,_composable,_conscious,_coreum,_cosmoshub,_crescent,_cronos,_cryptoorgchain,_decentr,_desmos,_divine,_doravota,_dungeon,_dydx,_dymension,_echelon,_empowerchain,_epix,_fandomchain,_fetchhub,_firmachain,_furya,_galaxy,_gateway,_genesisl1,_gitopia,_gnodi,_gonka,_gravitybridge,_haqq,_hazinachain,_hippoprotocol,_humans,_hyve,_impacthub,_imversed,_initia,_injective,_intento,_irisnet,_jackal,_joltify,_juno,_kava,_kimanetwork,_konstellation,_kopi,_kripton,_kujira,_kyve,_lava,_likecoin,_lombardledger,_lorenzo,_lumen,_lumera,_lumnetwork,_luxa,_mande,_manifest,_mantrachain,_medasdigital,_meme,_migaloo,_mirage,_mtgbp,_mucoin,_neutaro,_neutron,_neutronx,_nibiru,_nim,_noble,_nolus,_nomic,_nvnmchain,_nyx,_okexchain,_optio,_oraichain,_osmosis,_panacea,_passage,_paxi,_persistence,_planq,_point,_provenance,_pundix,_pylons,_qfs,_qie,_quicksilver,_qwoyn,_realio,_regen,_ritbit,_rizon,_safrochain,_saga,_scorum,_secretnetwork,_seda,_sei,_self,_sentinel,_sge,_shareledger,_shentu,_shido,_sidechain,_sifchain,_sommelier,_source,_sovr,_stratos,_stride,_sunrise,_symphony,_synternet,_tail,_taketitan,_tatcoin,_teritori,_terra,_terra2,_thejaynetwork,_titan,_turkchain,_unification,_uptick,_wolochain,_xion,_xpex,_xpla,_xrplevm,_zenrock,_zigchain];
 
 export default assets;

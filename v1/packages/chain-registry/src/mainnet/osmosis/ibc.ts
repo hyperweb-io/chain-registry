@@ -2851,6 +2851,37 @@ const info: IBCInfo[] = [
   {
     $schema: '../ibc_data.schema.json',
     chain_1: {
+      chain_name: 'kripton',
+      chain_id: 'kripton-1',
+      client_id: '07-tendermint-0',
+      connection_id: 'connection-0'
+    },
+    chain_2: {
+      chain_name: 'osmosis',
+      chain_id: 'osmosis-1',
+      client_id: '07-tendermint-3771',
+      connection_id: 'connection-11105'
+    },
+    channels: [{
+        chain_1: {
+          channel_id: 'channel-0',
+          port_id: 'transfer'
+        },
+        chain_2: {
+          channel_id: 'channel-111106',
+          port_id: 'transfer'
+        },
+        ordering: 'unordered',
+        version: 'ics20-1',
+        tags: {
+          status: 'ACTIVE',
+          preferred: true
+        }
+      }]
+  },
+  {
+    $schema: '../ibc_data.schema.json',
+    chain_1: {
       chain_name: 'kujira',
       chain_id: 'kaiyo-1',
       client_id: '07-tendermint-3',
@@ -5626,6 +5657,37 @@ const info: IBCInfo[] = [
     $schema: '../ibc_data.schema.json',
     chain_1: {
       chain_name: 'osmosis',
+      client_id: '07-tendermint-3775',
+      connection_id: 'connection-11107',
+      chain_id: 'osmosis-1'
+    },
+    chain_2: {
+      chain_name: 'tatcoin',
+      client_id: '07-tendermint-1',
+      connection_id: 'connection-1',
+      chain_id: 'tat-1'
+    },
+    channels: [{
+        chain_1: {
+          channel_id: 'channel-111108',
+          port_id: 'transfer'
+        },
+        chain_2: {
+          channel_id: 'channel-1',
+          port_id: 'transfer'
+        },
+        ordering: 'unordered',
+        version: 'ics20-1',
+        tags: {
+          status: 'ACTIVE',
+          preferred: true
+        }
+      }]
+  },
+  {
+    $schema: '../ibc_data.schema.json',
+    chain_1: {
+      chain_name: 'osmosis',
       chain_id: 'osmosis-1',
       client_id: '07-tendermint-2192',
       connection_id: 'connection-1710'
@@ -6016,22 +6078,22 @@ const info: IBCInfo[] = [
     chain_1: {
       chain_name: 'osmosis',
       chain_id: 'osmosis-1',
-      client_id: '07-tendermint-3765',
-      connection_id: 'connection-11102'
+      client_id: '07-tendermint-3778',
+      connection_id: 'connection-11109'
     },
     chain_2: {
       chain_name: 'xpex',
       chain_id: 'xpex-2',
-      client_id: '07-tendermint-1',
-      connection_id: 'connection-1'
+      client_id: '07-tendermint-2',
+      connection_id: 'connection-3'
     },
     channels: [{
         chain_1: {
-          channel_id: 'channel-111103',
+          channel_id: 'channel-111110',
           port_id: 'transfer'
         },
         chain_2: {
-          channel_id: 'channel-1',
+          channel_id: 'channel-2',
           port_id: 'transfer'
         },
         ordering: 'unordered',

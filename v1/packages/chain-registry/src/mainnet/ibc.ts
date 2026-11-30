@@ -81,6 +81,7 @@ import * as _kava from './kava';
 import * as _kimanetwork from './kimanetwork';
 import * as _konstellation from './konstellation';
 import * as _kopi from './kopi';
+import * as _kripton from './kripton';
 import * as _kujira from './kujira';
 import * as _kyve from './kyve';
 import * as _lava from './lava';
@@ -155,6 +156,7 @@ import * as _symphony from './symphony';
 import * as _synternet from './synternet';
 import * as _tail from './tail';
 import * as _taketitan from './taketitan';
+import * as _tatcoin from './tatcoin';
 import * as _teritori from './teritori';
 import * as _terra from './terra';
 import * as _terra2 from './terra2';
@@ -253,6 +255,7 @@ const ibc: IBCInfo[] = [
   ..._kimanetwork.ibc,
   ..._konstellation.ibc,
   ..._kopi.ibc,
+  ..._kripton.ibc,
   ..._kujira.ibc,
   ..._kyve.ibc,
   ..._lava.ibc,
@@ -327,6 +330,7 @@ const ibc: IBCInfo[] = [
   ..._synternet.ibc,
   ..._tail.ibc,
   ..._taketitan.ibc,
+  ..._tatcoin.ibc,
   ..._teritori.ibc,
   ..._terra.ibc,
   ..._terra2.ibc,

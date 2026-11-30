@@ -764,6 +764,30 @@ const info: AssetList = {
         png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/dungeon/images/DGN.png'
       },
       coingecko_id: 'dragon-coin-2'
+    },
+    {
+      description: 'FARM Coin - premium currency of the FarmGameBE game',
+      denom_units: [{
+          denom: 'factory/bze1p69yhn073fcz36dctksrf7ekdgjnuy47mel4sh/ufmc',
+          exponent: 0
+        }, {
+          denom: 'fmc',
+          exponent: 6
+        }],
+      type_asset: 'sdk.coin',
+      base: 'factory/bze1p69yhn073fcz36dctksrf7ekdgjnuy47mel4sh/ufmc',
+      name: 'FARM Coin',
+      display: 'fmc',
+      symbol: 'FMC',
+      logo_URIs: {
+        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/beezee/images/fmc.png'
+      },
+      images: [{
+          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/beezee/images/fmc.png'
+        }],
+      socials: {
+        website: 'https://farmgamebe.online'
+      }
     }
   ]
 };

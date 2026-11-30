@@ -4228,6 +4228,47 @@ const assets: AssetList = {
         }]
     },
     {
+      description: 'Native coin of the KRIPTON blockchain. Fixed total supply of 10,000,000 KPT, no inflation.',
+      denom_units: [{
+          denom: 'ibc/B2F710776B6275553AC5C26DF5730D0ABB9ADA55CF3461646BBBF09BC28CFE39',
+          exponent: 0,
+          aliases: ['ukpt']
+        }, {
+          denom: 'kpt',
+          exponent: 8
+        }],
+      type_asset: 'sdk.coin',
+      base: 'ibc/B2F710776B6275553AC5C26DF5730D0ABB9ADA55CF3461646BBBF09BC28CFE39',
+      name: 'KRIPTON',
+      display: 'kpt',
+      symbol: 'KPT',
+      logo_URIs: {
+        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/kripton/images/kpt.png'
+      },
+      images: [{
+          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/kripton/images/kpt.png',
+          theme: {
+            circle: true,
+            dark_mode: false
+          }
+        }],
+      socials: {
+        website: 'https://kripton.live'
+      },
+      traces: [{
+          type: 'ibc',
+          counterparty: {
+            channel_id: 'channel-0',
+            base_denom: 'ukpt',
+            chain_name: 'kripton'
+          },
+          chain: {
+            channel_id: 'channel-111106',
+            path: 'transfer/channel-111106/ukpt'
+          }
+        }]
+    },
+    {
       description: 'Kujira is a decentralized finance (DeFi) platform offering a suite of tools and services for managing and optimizing digital assets and investments.',
       denom_units: [{
           denom: 'ibc/BB6BCDB515050BAE97516111873CCD7BCF1FD0CCB723CC12F3C4F704D6C646CE',
@@ -9891,6 +9932,47 @@ const assets: AssetList = {
         }]
     },
     {
+      description: 'Native coin of the KRIPTON blockchain. Fixed total supply of 10,000,000 KPT, no inflation.',
+      denom_units: [{
+          denom: 'ibc/B2F710776B6275553AC5C26DF5730D0ABB9ADA55CF3461646BBBF09BC28CFE39',
+          exponent: 0,
+          aliases: ['ukpt']
+        }, {
+          denom: 'kpt',
+          exponent: 8
+        }],
+      type_asset: 'sdk.coin',
+      base: 'ibc/B2F710776B6275553AC5C26DF5730D0ABB9ADA55CF3461646BBBF09BC28CFE39',
+      name: 'KRIPTON',
+      display: 'kpt',
+      symbol: 'KPT',
+      logo_URIs: {
+        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/kripton/images/kpt.png'
+      },
+      images: [{
+          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/kripton/images/kpt.png',
+          theme: {
+            circle: true,
+            dark_mode: false
+          }
+        }],
+      socials: {
+        website: 'https://kripton.live'
+      },
+      traces: [{
+          type: 'ibc',
+          counterparty: {
+            channel_id: 'channel-0',
+            base_denom: 'ukpt',
+            chain_name: 'kripton'
+          },
+          chain: {
+            channel_id: 'channel-111106',
+            path: 'transfer/channel-111106/ukpt'
+          }
+        }]
+    },
+    {
       description: 'Kujira is a decentralized finance (DeFi) platform offering a suite of tools and services for managing and optimizing digital assets and investments.',
       denom_units: [{
           denom: 'ibc/BB6BCDB515050BAE97516111873CCD7BCF1FD0CCB723CC12F3C4F704D6C646CE',
@@ -13638,6 +13720,40 @@ const assets: AssetList = {
         }]
     },
     {
+      description: 'The native staking and transaction fee token of the TatCoin blockchain.',
+      denom_units: [{
+          denom: 'ibc/0E1F0FFD55805843C7467B50EC390822F815484E0F3F06D6D92750DDF6DF5074',
+          exponent: 0,
+          aliases: ['utat']
+        }, {
+          denom: 'TAT',
+          exponent: 6
+        }],
+      type_asset: 'sdk.coin',
+      base: 'ibc/0E1F0FFD55805843C7467B50EC390822F815484E0F3F06D6D92750DDF6DF5074',
+      display: 'TAT',
+      name: 'TatCoin',
+      symbol: 'TAT',
+      logo_URIs: {
+        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/tatcoin/images/tatcoin.png'
+      },
+      images: [{
+          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/tatcoin/images/tatcoin.png'
+        }],
+      traces: [{
+          type: 'ibc',
+          counterparty: {
+            channel_id: 'channel-1',
+            base_denom: 'utat',
+            chain_name: 'tatcoin'
+          },
+          chain: {
+            channel_id: 'channel-111108',
+            path: 'transfer/channel-111108/utat'
+          }
+        }]
+    },
+    {
       description: 'The native token of Teritori',
       denom_units: [{
           denom: 'ibc/EB7FB9C8B425F289B63703413327C2051030E848CE4EAAEA2E51199D6D39D3EC',
@@ -14913,14 +15029,14 @@ const assets: AssetList = {
     {
       description: 'XPX, the native staking and fee token of XPEX Chain.',
       denom_units: [{
-          denom: 'ibc/977E0C0764110C8B33E659307AFAA335FE1B64119F8DBAB43F9E379D74838C0F',
+          denom: 'ibc/0DAA0352C88BD57DC3B68312EF4E43AA47D895F46AEA4D070C6A4D4644C17688',
           exponent: 0,
           aliases: ['uxpx']
         }, {
           denom: 'xpx',
           exponent: 6
         }],
-      base: 'ibc/977E0C0764110C8B33E659307AFAA335FE1B64119F8DBAB43F9E379D74838C0F',
+      base: 'ibc/0DAA0352C88BD57DC3B68312EF4E43AA47D895F46AEA4D070C6A4D4644C17688',
       name: 'XPEX',
       display: 'xpx',
       symbol: 'XPX',
@@ -14934,13 +15050,13 @@ const assets: AssetList = {
       traces: [{
           type: 'ibc',
           counterparty: {
-            channel_id: 'channel-1',
+            channel_id: 'channel-2',
             base_denom: 'uxpx',
             chain_name: 'xpex'
           },
           chain: {
-            channel_id: 'channel-111103',
-            path: 'transfer/channel-111103/uxpx'
+            channel_id: 'channel-111110',
+            path: 'transfer/channel-111110/uxpx'
           }
         }]
     },
@@ -17135,6 +17251,40 @@ const assets: AssetList = {
         }]
     },
     {
+      description: 'The native staking and transaction fee token of the TatCoin blockchain.',
+      denom_units: [{
+          denom: 'ibc/0E1F0FFD55805843C7467B50EC390822F815484E0F3F06D6D92750DDF6DF5074',
+          exponent: 0,
+          aliases: ['utat']
+        }, {
+          denom: 'TAT',
+          exponent: 6
+        }],
+      type_asset: 'sdk.coin',
+      base: 'ibc/0E1F0FFD55805843C7467B50EC390822F815484E0F3F06D6D92750DDF6DF5074',
+      display: 'TAT',
+      name: 'TatCoin',
+      symbol: 'TAT',
+      logo_URIs: {
+        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/tatcoin/images/tatcoin.png'
+      },
+      images: [{
+          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/tatcoin/images/tatcoin.png'
+        }],
+      traces: [{
+          type: 'ibc',
+          counterparty: {
+            channel_id: 'channel-1',
+            base_denom: 'utat',
+            chain_name: 'tatcoin'
+          },
+          chain: {
+            channel_id: 'channel-111108',
+            path: 'transfer/channel-111108/utat'
+          }
+        }]
+    },
+    {
       description: 'The native token of Teritori',
       denom_units: [{
           denom: 'ibc/EB7FB9C8B425F289B63703413327C2051030E848CE4EAAEA2E51199D6D39D3EC',
@@ -18410,14 +18560,14 @@ const assets: AssetList = {
     {
       description: 'XPX, the native staking and fee token of XPEX Chain.',
       denom_units: [{
-          denom: 'ibc/977E0C0764110C8B33E659307AFAA335FE1B64119F8DBAB43F9E379D74838C0F',
+          denom: 'ibc/0DAA0352C88BD57DC3B68312EF4E43AA47D895F46AEA4D070C6A4D4644C17688',
           exponent: 0,
           aliases: ['uxpx']
         }, {
           denom: 'xpx',
           exponent: 6
         }],
-      base: 'ibc/977E0C0764110C8B33E659307AFAA335FE1B64119F8DBAB43F9E379D74838C0F',
+      base: 'ibc/0DAA0352C88BD57DC3B68312EF4E43AA47D895F46AEA4D070C6A4D4644C17688',
       name: 'XPEX',
       display: 'xpx',
       symbol: 'XPX',
@@ -18431,13 +18581,13 @@ const assets: AssetList = {
       traces: [{
           type: 'ibc',
           counterparty: {
-            channel_id: 'channel-1',
+            channel_id: 'channel-2',
             base_denom: 'uxpx',
             chain_name: 'xpex'
           },
           chain: {
-            channel_id: 'channel-111103',
-            path: 'transfer/channel-111103/uxpx'
+            channel_id: 'channel-111110',
+            path: 'transfer/channel-111110/uxpx'
           }
         }]
     },

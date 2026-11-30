@@ -97,8 +97,8 @@ const info: Chain = {
   },
   explorers: [{
       kind: 'injectiveprotocol',
-      url: 'https://testnet.explorer.injective.network/',
-      tx_page: 'https://testnet.explorer.injective.network/transaction/${txHash}'
+      url: 'https://www.mintscan.io/injective-testnet/',
+      tx_page: 'https://www.mintscan.io/injective-testnet/tx/${txHash}'
     }]
 };
 export default info;
