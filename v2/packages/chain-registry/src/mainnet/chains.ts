@@ -108,6 +108,7 @@ import * as _kiichain from './kiichain';
 import * as _kimanetwork from './kimanetwork';
 import * as _konstellation from './konstellation';
 import * as _kopi from './kopi';
+import * as _kripton from './kripton';
 import * as _kudora from './kudora';
 import * as _kujira from './kujira';
 import * as _kyve from './kyve';
@@ -205,6 +206,7 @@ import * as _synternet from './synternet';
 import * as _tac from './tac';
 import * as _tail from './tail';
 import * as _taketitan from './taketitan';
+import * as _tatcoin from './tatcoin';
 import * as _tenet from './tenet';
 import * as _teritori from './teritori';
 import * as _terpnetwork from './terpnetwork';
@@ -345,6 +347,7 @@ const chains: Chain[] = [
   _kimanetwork.chain,
   _konstellation.chain,
   _kopi.chain,
+  _kripton.chain,
   _kudora.chain,
   _kujira.chain,
   _kyve.chain,
@@ -442,6 +445,7 @@ const chains: Chain[] = [
   _tac.chain,
   _tail.chain,
   _taketitan.chain,
+  _tatcoin.chain,
   _tenet.chain,
   _teritori.chain,
   _terpnetwork.chain,

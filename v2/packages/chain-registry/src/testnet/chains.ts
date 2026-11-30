@@ -144,6 +144,7 @@ import * as _uniontestnet from './uniontestnet';
 import * as _upticktestnet from './upticktestnet';
 import * as _wardenprotocoltestnet from './wardenprotocoltestnet';
 import * as _wavehashtestnet from './wavehashtestnet';
+import * as _web3oschaintestnet from './web3oschaintestnet';
 import * as _xarchaintestnet from './xarchaintestnet';
 import * as _xiontestnet2 from './xiontestnet2';
 import * as _xplatestnet from './xplatestnet';
@@ -297,6 +298,7 @@ const chains: Chain[] = [
   _upticktestnet.chain,
   _wardenprotocoltestnet.chain,
   _wavehashtestnet.chain,
+  _web3oschaintestnet.chain,
   _xarchaintestnet.chain,
   _xiontestnet2.chain,
   _xplatestnet.chain,

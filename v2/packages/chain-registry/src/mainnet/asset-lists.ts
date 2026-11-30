@@ -108,6 +108,7 @@ import * as _kiichain from './kiichain';
 import * as _kimanetwork from './kimanetwork';
 import * as _konstellation from './konstellation';
 import * as _kopi from './kopi';
+import * as _kripton from './kripton';
 import * as _kudora from './kudora';
 import * as _kujira from './kujira';
 import * as _kyve from './kyve';
@@ -205,6 +206,7 @@ import * as _synternet from './synternet';
 import * as _tac from './tac';
 import * as _tail from './tail';
 import * as _taketitan from './taketitan';
+import * as _tatcoin from './tatcoin';
 import * as _tenet from './tenet';
 import * as _teritori from './teritori';
 import * as _terpnetwork from './terpnetwork';
@@ -345,6 +347,7 @@ const assetList: AssetList[] = [
   _kimanetwork.assetList,
   _konstellation.assetList,
   _kopi.assetList,
+  _kripton.assetList,
   _kudora.assetList,
   _kujira.assetList,
   _kyve.assetList,
@@ -442,6 +445,7 @@ const assetList: AssetList[] = [
   _tac.assetList,
   _tail.assetList,
   _taketitan.assetList,
+  _tatcoin.assetList,
   _tenet.assetList,
   _teritori.assetList,
   _terpnetwork.assetList,
