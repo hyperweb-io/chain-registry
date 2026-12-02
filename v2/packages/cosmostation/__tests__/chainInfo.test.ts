@@ -1,7 +1,7 @@
-import { assetLists, chains } from 'chain-registry';
 import { Chain } from '@chain-registry/types';
 
 import { chainRegistryChainToCosmostation } from '../src/';
+import { assetLists, chains } from '../test-utils';
 
 const testChainData = async (_chainName: string, chainId: string) => {
   const chainRegChain: Chain = chains.find(

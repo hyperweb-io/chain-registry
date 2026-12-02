@@ -10,12 +10,12 @@ exports[`getExplorer 1`] = `
   "coinType": "118",
   "displayDenom": "OSMO",
   "gasRate": {
-    "average": "0.1",
-    "low": "0.03",
+    "average": "0.025",
+    "low": "0",
     "tiny": "0.00025",
   },
   "imageURL": "https://raw.githubusercontent.com/cosmos/chain-registry/master/osmosis/images/osmo.svg",
-  "restURL": "https://rest.osmosis.goldenratiostaking.net",
+  "restURL": "https://lcd-osmosis.whispernode.com",
 }
 `;
 
@@ -29,11 +29,11 @@ exports[`keplr 1`] = `
   "coinType": "118",
   "displayDenom": "OSMO",
   "gasRate": {
-    "average": "0.1",
-    "low": "0.03",
+    "average": "0.025",
+    "low": "0",
     "tiny": "0.00025",
   },
   "imageURL": "https://raw.githubusercontent.com/cosmos/chain-registry/master/osmosis/images/osmo.svg",
-  "restURL": "https://lcd.osmosis.zone/",
+  "restURL": "https://osmosis-lcd.quickapi.com:443",
 }
 `;
