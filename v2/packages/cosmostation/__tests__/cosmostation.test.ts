@@ -1,6 +1,5 @@
-import { assetLists, chains } from 'chain-registry';
-
 import { chainRegistryChainToCosmostation } from '../src';
+import { assetLists, chains } from '../test-utils';
 
 it('keplr', () => {
   const chain = chains.find((chain) => chain.chainName === 'osmosis')!;

@@ -10,11 +10,11 @@ exports[`gravity 1`] = `
   "coinType": "118",
   "displayDenom": "GRAV",
   "gasRate": {
-    "average": "0",
-    "low": "0",
+    "average": "0.025",
+    "low": "0.01",
     "tiny": "0.00025",
   },
-  "imageURL": "https://raw.githubusercontent.com/cosmos/chain-registry/master/gravitybridge/images/grav.png",
+  "imageURL": "https://raw.githubusercontent.com/cosmos/chain-registry/master/gravitybridge/images/grav.svg",
   "restURL": "https://gravitychain.io:1317",
 }
 `;
@@ -29,11 +29,11 @@ exports[`kava 1`] = `
   "coinType": "459",
   "displayDenom": "KAVA",
   "gasRate": {
-    "average": "0.1",
-    "low": "0.05",
+    "average": "0.025",
+    "low": "0.01",
     "tiny": "0.00025",
   },
-  "imageURL": "https://raw.githubusercontent.com/cosmos/chain-registry/master/kava/images/kava.svg",
+  "imageURL": "https://raw.githubusercontent.com/cosmos/chain-registry/master/kava/images/kava.png",
   "restURL": "https://api.data.kava.io/",
 }
 `;
@@ -48,12 +48,12 @@ exports[`osmosis 1`] = `
   "coinType": "118",
   "displayDenom": "OSMO",
   "gasRate": {
-    "average": "0.1",
-    "low": "0.03",
+    "average": "0.025",
+    "low": "0",
     "tiny": "0.00025",
   },
   "imageURL": "https://raw.githubusercontent.com/cosmos/chain-registry/master/osmosis/images/osmo.svg",
-  "restURL": "https://lcd.osmosis.zone/",
+  "restURL": "https://osmosis-lcd.quickapi.com:443",
 }
 `;
 
@@ -64,11 +64,11 @@ exports[`persistence 1`] = `
   "chainId": "core-1",
   "chainName": "Persistence",
   "coinGeckoId": "persistence",
-  "coinType": "118",
+  "coinType": "750",
   "displayDenom": "XPRT",
   "gasRate": {
     "average": "0.025",
-    "low": "0",
+    "low": "0.01",
     "tiny": "0.00025",
   },
   "imageURL": "https://raw.githubusercontent.com/cosmos/chain-registry/master/persistence/images/xprt.svg",
