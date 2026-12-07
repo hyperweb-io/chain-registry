@@ -251,6 +251,12 @@ const info: Chain = {
   },
   explorers: [
     {
+      kind: 'Mintscan',
+      url: 'https://mintscan.io/terra-classic/',
+      txPage: 'https://mintscan.io/terra-classic/tx/${txHash}',
+      accountPage: 'https://mintscan.io/terra-classic/address/${accountAddress}'
+    },
+    {
       kind: 'hexxagon-finder',
       url: 'https://finder.terra-classic.hexxagon.io/',
       txPage: 'https://finder.terra-classic.hexxagon.io/mainnet/tx/${txHash}',
@@ -272,12 +278,6 @@ const info: Chain = {
       url: 'https://atomscan.com/terra',
       txPage: 'https://atomscan.com/terra/transactions/${txHash}',
       accountPage: 'https://atomscan.com/terra/accounts/${accountAddress}'
-    },
-    {
-      kind: 'staking-explorer.com',
-      url: 'https://staking-explorer.com/explorer/terra',
-      txPage: 'https://staking-explorer.com/transaction.php?chain=terra&tx=${txHash}',
-      accountPage: 'https://staking-explorer.com/account.php?chain=terra&addr=${accountAddress}'
     },
     {
       kind: 'moon-runners',

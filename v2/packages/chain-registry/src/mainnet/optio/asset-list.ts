@@ -18,8 +18,7 @@ const info: AssetList = {
       symbol: 'OPT',
       images: [{
           png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/optio/images/opt.png'
-        }],
-      coingeckoId: 'optio'
+        }]
     }]
 };
 export default info;

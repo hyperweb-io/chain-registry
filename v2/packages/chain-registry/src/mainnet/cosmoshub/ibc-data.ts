@@ -1198,7 +1198,7 @@ const info: IBCData[] = [
       connectionId: 'connection-338'
     },
     chain2: {
-      chainName: 'irisnet',
+      chainName: 'irisnet1',
       chainId: 'irishub-1',
       clientId: '07-tendermint-31',
       connectionId: 'connection-22'
@@ -1213,7 +1213,11 @@ const info: IBCData[] = [
           portId: 'transfer'
         },
         ordering: 'unordered',
-        version: 'ics20-1'
+        version: 'ics20-1',
+        tags: {
+          preferred: false,
+          status: 'INACTIVE'
+        }
       }]
   },
   {

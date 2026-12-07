@@ -250,6 +250,12 @@ const info: Chain = {
   },
   explorers: [
     {
+      kind: 'Mintscan',
+      url: 'https://mintscan.io/haqq/',
+      txPage: 'https://mintscan.io/haqq/tx/${txHash}',
+      accountPage: 'https://mintscan.io/haqq/address/${accountAddress}'
+    },
+    {
       kind: 'ping.pub',
       url: 'https://ping.pub/haqq',
       txPage: 'https://ping.pub/haqq/tx/${txHash}'
@@ -258,17 +264,6 @@ const info: Chain = {
       kind: 'blockscout',
       url: 'https://explorer.haqq.network',
       txPage: 'https://explorer.haqq.network/tx/${txHash}'
-    },
-    {
-      kind: 'explorers.guru',
-      url: 'https://haqq.explorers.guru',
-      txPage: 'https://haqq.explorers.guru/transaction/${txHash}'
-    },
-    {
-      kind: 'staking-explorer.com',
-      url: 'https://staking-explorer.com/explorer/haqq',
-      txPage: 'https://staking-explorer.com/transaction.php?chain=haqq&tx=${txHash}',
-      accountPage: 'https://staking-explorer.com/account.php?chain=haqq&addr=${accountAddress}'
     },
     {
       kind: 'NodeStake Explorer',
@@ -284,11 +279,6 @@ const info: Chain = {
       kind: '🔥STAVR🔥 Explorer',
       url: 'https://explorer.stavr.tech/HAQQ-Mainnet',
       txPage: 'https://explorer.stavr.tech/HAQQ-Mainnet/tx/${txHash}'
-    },
-    {
-      kind: 'OneNov Explorer',
-      url: 'https://explorer.onenov.xyz/haqq-mainnet',
-      txPage: 'https://explorer.onenov.xyz/haqq-mainnet/tx/${txHash}'
     }
   ],
   images: [{

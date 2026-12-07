@@ -31,31 +31,31 @@ const info: Chain = {
   },
   codebase: {
     gitRepo: 'https://github.com/realiotech/realio-network',
-    recommendedVersion: 'v1.4.0',
-    compatibleVersions: ['v1.4.0'],
+    recommendedVersion: 'v1.8.0',
+    compatibleVersions: ['v1.8.0'],
     binaries: {
-      "linux/amd64": 'https://github.com/realiotech/realio-network/releases/download/v1.4.0/realio-network_Linux_x86_64.tar.gz',
-      "linux/arm64": 'https://github.com/realiotech/realio-network/releases/download/v1.4.0/realio-network_Linux_arm64.tar.gz',
-      "darwin/amd64": 'https://github.com/realiotech/realio-network/releases/download/v1.4.0/realio-network_Darwin_x86_64.tar.gz',
-      "darwin/arm64": 'https://github.com/realiotech/realio-network/releases/download/v1.4.0/realio-network_Darwin_arm64.tar.gz',
-      "windows/amd64": 'https://github.com/realiotech/realio-network/releases/download/v1.4.0/realio-network_Windows_x86_64.zip'
+      "linux/amd64": 'https://github.com/realiotech/realio-network/releases/download/v1.8.0/realio-network_Linux_x86_64.tar.gz',
+      "linux/arm64": 'https://github.com/realiotech/realio-network/releases/download/v1.8.0/realio-network_Linux_arm64.tar.gz',
+      "darwin/amd64": 'https://github.com/realiotech/realio-network/releases/download/v1.8.0/realio-network_Darwin_x86_64.tar.gz',
+      "darwin/arm64": 'https://github.com/realiotech/realio-network/releases/download/v1.8.0/realio-network_Darwin_arm64.tar.gz',
+      "windows/amd64": 'https://github.com/realiotech/realio-network/releases/download/v1.8.0/realio-network_Windows_x86_64.zip'
     },
     consensus: {
       type: 'cometbft',
-      version: 'v0.38.17'
+      version: 'v0.38.21'
     },
     genesis: {
       genesisUrl: 'https://raw.githubusercontent.com/realiotech/mainnet/main/realionetwork_3301-1/genesis.json'
     },
     sdk: {
       type: 'cosmos',
-      version: 'v0.50'
+      version: 'v0.53'
     },
     ibc: {
       type: 'go',
-      version: 'v10'
+      version: 'v10.4.0'
     },
-    tag: 'v1.4.0'
+    tag: 'v1.8.0'
   },
   logoURIs: {
     png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/realio/images/rio.png'
@@ -252,6 +252,15 @@ const info: Chain = {
       url: 'https://explorer.moonbridge.org/realio',
       txPage: 'https://explorer.moonbridge.org/realio/tx/${txHash}',
       accountPage: 'https://explorer.moonbridge.org/realio/account/${accountAddress}'
+    },
+    {
+      kind: 'Kynraze Explorer',
+      url: 'https://explorer.kynraze.com/realio',
+      txPage: 'https://explorer.kynraze.com/realio/tx/${txHash}',
+      accountPage: 'https://explorer.kynraze.com/realio/account/${accountAddress}',
+      validatorPage: 'https://explorer.kynraze.com/realio/validators/${validatorAddress}',
+      proposalPage: 'https://explorer.kynraze.com/realio/gov/${proposalId}',
+      blockPage: 'https://explorer.kynraze.com/realio/blocks/${blockHeight}'
     }
   ],
   images: [{

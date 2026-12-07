@@ -547,6 +547,15 @@ const info: Chain = {
       url: 'https://moon-runners.net/cosmoshub/mainnet',
       txPage: 'https://moon-runners.net/cosmoshub/mainnet/finder?search=${txHash}',
       accountPage: 'https://moon-runners.net/cosmoshub/mainnet/finder?search=${accountAddress}'
+    },
+    {
+      kind: 'Kynraze Explorer',
+      url: 'https://explorer.kynraze.com/cosmoshub',
+      txPage: 'https://explorer.kynraze.com/cosmoshub/tx/${txHash}',
+      accountPage: 'https://explorer.kynraze.com/cosmoshub/account/${accountAddress}',
+      validatorPage: 'https://explorer.kynraze.com/cosmoshub/validators/${validatorAddress}',
+      proposalPage: 'https://explorer.kynraze.com/cosmoshub/gov/${proposalId}',
+      blockPage: 'https://explorer.kynraze.com/cosmoshub/blocks/${blockHeight}'
     }
   ],
   images: [{

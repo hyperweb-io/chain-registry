@@ -504,7 +504,10 @@ const info: Chain = {
       kind: 'Kynraze Explorer',
       url: 'https://explorer.kynraze.com/atomone',
       txPage: 'https://explorer.kynraze.com/atomone/tx/${txHash}',
-      accountPage: 'https://explorer.kynraze.com/atomone/account/${accountAddress}'
+      accountPage: 'https://explorer.kynraze.com/atomone/account/${accountAddress}',
+      validatorPage: 'https://explorer.kynraze.com/atomone/validators/${validatorAddress}',
+      proposalPage: 'https://explorer.kynraze.com/atomone/gov/${proposalId}',
+      blockPage: 'https://explorer.kynraze.com/atomone/blocks/${blockHeight}'
     },
     {
       kind: 'Cosmotracker',

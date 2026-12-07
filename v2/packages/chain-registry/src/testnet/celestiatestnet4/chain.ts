@@ -187,6 +187,15 @@ const info: Chain = {
       validatorPage: 'https://bitbasic.com/celestia-mocha/validators/${validatorAddress}',
       proposalPage: 'https://bitbasic.com/celestia-mocha/proposals/${proposalId}',
       blockPage: 'https://bitbasic.com/celestia-mocha/blocks/${blockHeight}'
+    },
+    {
+      kind: 'Kynraze Explorer',
+      url: 'https://explorer.kynraze.com/celestia-testnet',
+      txPage: 'https://explorer.kynraze.com/celestia-testnet/tx/${txHash}',
+      accountPage: 'https://explorer.kynraze.com/celestia-testnet/account/${accountAddress}',
+      validatorPage: 'https://explorer.kynraze.com/celestia-testnet/validators/${validatorAddress}',
+      proposalPage: 'https://explorer.kynraze.com/celestia-testnet/gov/${proposalId}',
+      blockPage: 'https://explorer.kynraze.com/celestia-testnet/blocks/${blockHeight}'
     }
   ]
 };

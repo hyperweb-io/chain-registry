@@ -28,7 +28,6 @@ const info: AssetList = {
         'layer1',
         'DAO'
       ],
-      coingeckoId: 'paxi-network',
       socials: {
         website: 'https://paxinet.io',
         x: 'https://x.com/paxiweb3',

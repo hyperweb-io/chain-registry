@@ -150,6 +150,15 @@ const info: Chain = {
       url: 'https://moon-runners.net/mantra/mainnet',
       txPage: 'https://moon-runners.net/mantra/mainnet/finder?search=${txHash}',
       accountPage: 'https://moon-runners.net/mantra/mainnet/finder?search=${accountAddress}'
+    },
+    {
+      kind: 'Kynraze Explorer',
+      url: 'https://explorer.kynraze.com/mantra',
+      txPage: 'https://explorer.kynraze.com/mantra/tx/${txHash}',
+      accountPage: 'https://explorer.kynraze.com/mantra/account/${accountAddress}',
+      validatorPage: 'https://explorer.kynraze.com/mantra/validators/${validatorAddress}',
+      proposalPage: 'https://explorer.kynraze.com/mantra/gov/${proposalId}',
+      blockPage: 'https://explorer.kynraze.com/mantra/blocks/${blockHeight}'
     }
   ],
   keywords: [

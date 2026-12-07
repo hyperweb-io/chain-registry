@@ -268,6 +268,15 @@ const info: Chain = {
       url: 'https://explorer.crouton.digital/mainnets/cheqd/overview',
       txPage: 'https://explorer.crouton.digital/mainnets/cheqd/transactions/${txHash}',
       accountPage: 'https://explorer.crouton.digital/mainnets/cheqd/account/${accountAddress}'
+    },
+    {
+      kind: 'Kynraze Explorer',
+      url: 'https://explorer.kynraze.com/cheqd',
+      txPage: 'https://explorer.kynraze.com/cheqd/tx/${txHash}',
+      accountPage: 'https://explorer.kynraze.com/cheqd/account/${accountAddress}',
+      validatorPage: 'https://explorer.kynraze.com/cheqd/validators/${validatorAddress}',
+      proposalPage: 'https://explorer.kynraze.com/cheqd/gov/${proposalId}',
+      blockPage: 'https://explorer.kynraze.com/cheqd/blocks/${blockHeight}'
     }
   ],
   logoURIs: {

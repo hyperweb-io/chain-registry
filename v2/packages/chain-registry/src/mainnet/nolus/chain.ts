@@ -156,31 +156,17 @@ const info: Chain = {
       }
     ]
   },
-  explorers: [
-    {
-      kind: 'Nodes Guru Explorer',
-      url: 'https://nolus.explorers.guru',
-      txPage: 'https://nolus.explorers.guru/transaction/${txHash}'
-    },
-    {
-      kind: 'staking-explorer.com',
-      url: 'https://staking-explorer.com/explorer/nolus',
-      txPage: 'https://staking-explorer.com/transaction.php?chain=nolus&tx=${txHash}',
-      accountPage: 'https://staking-explorer.com/account.php?chain=nolus&addr=${accountAddress}'
-    },
-    {
-      kind: 'KJ Nodes Explorer',
-      url: 'https://explorer.kjnodes.com/nolus',
-      txPage: 'https://explorer.kjnodes.com/nolus/tx/${txHash}',
-      accountPage: 'https://explorer.kjnodes.com/nolus/account/${accountAddress}'
-    },
-    {
+  explorers: [{
+      kind: 'Mintscan',
+      url: 'https://mintscan.io/nolus/',
+      txPage: 'https://mintscan.io/nolus/tx/${txHash}',
+      accountPage: 'https://mintscan.io/nolus/address/${accountAddress}'
+    }, {
       kind: 'moon-runners',
       url: 'https://moon-runners.net/nolus/mainnet',
       txPage: 'https://moon-runners.net/nolus/mainnet/finder?search=${txHash}',
       accountPage: 'https://moon-runners.net/nolus/mainnet/finder?search=${accountAddress}'
-    }
-  ],
+    }],
   keywords: ['mainnet'],
   images: [{
       png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/nolus/images/nolus.png',

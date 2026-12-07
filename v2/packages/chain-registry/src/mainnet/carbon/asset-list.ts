@@ -543,24 +543,24 @@ const info: AssetList = {
       coingeckoId: 'evmos'
     },
     {
-      description: 'IRIS token on Carbon',
+      description: 'Deprecated: IRIS token from the halted irishub-1 chain (transfer/channel-28/uiris), no longer redeemable.',
+      deprecated: true,
       denomUnits: [{
           denom: 'ibc/4E06CF24FEBFB3F5AF645377DCC0B70AA6183BAF6B918B8B6243FCDEB7D38118',
           exponent: 0
         }, {
-          denom: 'iris',
-          exponent: 6,
-          aliases: ['IRIS']
+          denom: 'oldiris',
+          exponent: 6
         }],
       typeAsset: 'ics20',
       base: 'ibc/4E06CF24FEBFB3F5AF645377DCC0B70AA6183BAF6B918B8B6243FCDEB7D38118',
       name: 'IRIS Hub Staking Coin',
-      display: 'iris',
-      symbol: 'IRIS',
+      display: 'oldiris',
+      symbol: 'OLDIRIS',
       traces: [{
           type: 'ibc',
           counterparty: {
-            chainName: 'irisnet',
+            chainName: 'irisnet1',
             baseDenom: 'uiris',
             channelId: 'channel-68'
           },
@@ -575,13 +575,12 @@ const info: AssetList = {
       },
       images: [{
           imageSync: {
-            chainName: 'irisnet',
+            chainName: 'irisnet1',
             baseDenom: 'uiris'
           },
           png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png',
           svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg'
-        }],
-      coingeckoId: 'iris-network'
+        }]
     },
     {
       description: 'KUJI token on Carbon',

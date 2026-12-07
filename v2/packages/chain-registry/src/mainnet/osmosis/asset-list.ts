@@ -1194,24 +1194,25 @@ const info: AssetList = {
       coingeckoId: 'sentinel'
     },
     {
-      description: 'The IRIS token is the native governance token for the IrisNet chain.',
+      description: 'Deprecated: IRIS voucher from the halted irishub-1 chain (transfer/channel-6/uiris), no longer redeemable. This denom also carries about 455 billion IRIS from the exploit; use the irishub-2 compensation voucher instead.',
+      deprecated: true,
       denomUnits: [{
           denom: 'ibc/7C4D60AA95E5A7558B0A364860979CA34B7FF8AAF255B87AF9E879374470CEC0',
           exponent: 0,
           aliases: ['uiris']
         }, {
-          denom: 'iris',
+          denom: 'oldiris',
           exponent: 6
         }],
       typeAsset: 'ics20',
       base: 'ibc/7C4D60AA95E5A7558B0A364860979CA34B7FF8AAF255B87AF9E879374470CEC0',
       name: 'IRISnet',
-      display: 'iris',
-      symbol: 'IRIS',
+      display: 'oldiris',
+      symbol: 'OLDIRIS',
       traces: [{
           type: 'ibc',
           counterparty: {
-            chainName: 'irisnet',
+            chainName: 'irisnet1',
             baseDenom: 'uiris',
             channelId: 'channel-3'
           },
@@ -1226,13 +1227,52 @@ const info: AssetList = {
       },
       images: [{
           imageSync: {
+            chainName: 'irisnet1',
+            baseDenom: 'uiris'
+          },
+          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png',
+          svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg'
+        }]
+    },
+    {
+      description: 'The IRIS compensation voucher issued on irishub-2 (1:1 for pre-attack Osmosis holdings at height 71034265).',
+      denomUnits: [{
+          denom: 'ibc/E56531F1D827F47AB2BE539DBF37A71715F856D964C1F4C385E3755D27A23E4D',
+          exponent: 0,
+          aliases: ['uiris']
+        }, {
+          denom: 'iris',
+          exponent: 6
+        }],
+      typeAsset: 'ics20',
+      base: 'ibc/E56531F1D827F47AB2BE539DBF37A71715F856D964C1F4C385E3755D27A23E4D',
+      name: 'IRISnet',
+      display: 'iris',
+      symbol: 'IRIS',
+      traces: [{
+          type: 'ibc',
+          counterparty: {
+            chainName: 'irisnet',
+            baseDenom: 'uiris',
+            channelId: 'channel-0'
+          },
+          chain: {
+            channelId: 'channel-111109',
+            path: 'transfer/channel-111109/uiris'
+          }
+        }],
+      logoURIs: {
+        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png',
+        svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg'
+      },
+      images: [{
+          imageSync: {
             chainName: 'irisnet',
             baseDenom: 'uiris'
           },
           png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png',
           svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg'
-        }],
-      coingeckoId: 'iris-network'
+        }]
     },
     {
       description: 'IOV coin is the token for the Starname (IOV) Asset Name Service',
@@ -16802,8 +16842,7 @@ const info: AssetList = {
             baseDenom: 'uandr'
           },
           png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/andromeda/images/andromeda-logo.png'
-        }],
-      coingeckoId: 'andromeda-2'
+        }]
     },
     {
       description: 'Chain-key Bitcoin bridged via Omnity Network.',
@@ -22830,7 +22869,6 @@ const info: AssetList = {
       name: 'GRDX',
       display: 'GRDX',
       symbol: 'GRDX',
-      coingeckoId: 'garudax',
       socials: {
         website: 'https://garuda-defi.org/',
         x: 'https://x.com/garuda_defi'

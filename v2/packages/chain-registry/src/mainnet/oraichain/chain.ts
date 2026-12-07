@@ -199,14 +199,15 @@ const info: Chain = {
   },
   explorers: [
     {
+      kind: 'Mintscan',
+      url: 'https://mintscan.io/oraichain/',
+      txPage: 'https://mintscan.io/oraichain/tx/${txHash}',
+      accountPage: 'https://mintscan.io/oraichain/address/${accountAddress}'
+    },
+    {
       kind: 'oraiscan',
       url: 'https://scan.orai.io',
       txPage: 'https://scan.orai.io/txs/${txHash}'
-    },
-    {
-      kind: 'Nodine Explorer',
-      url: 'https://explorer.co.id/orai',
-      txPage: 'https://explorer.co.id/orai/tx/${txHash}'
     },
     {
       kind: 'Blockval Explorer',
@@ -218,12 +219,6 @@ const info: Chain = {
       url: 'https://atomscan.com/orai',
       txPage: 'https://atomscan.com/orai/transactions/${txHash}',
       accountPage: 'https://atomscan.com/orai/accounts/${accountAddress}'
-    },
-    {
-      kind: 'staking-explorer.com',
-      url: 'https://staking-explorer.com/explorer/oraichain',
-      txPage: 'https://staking-explorer.com/transaction.php?chain=oraichain&tx=${txHash}',
-      accountPage: 'https://staking-explorer.com/account.php?chain=oraichain&addr=${accountAddress}'
     },
     {
       kind: 'KonsorTech Explorer',

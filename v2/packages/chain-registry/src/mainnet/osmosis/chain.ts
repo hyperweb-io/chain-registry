@@ -631,6 +631,15 @@ const info: Chain = {
       url: 'https://moon-runners.net/osmosis/mainnet',
       txPage: 'https://moon-runners.net/osmosis/mainnet/finder?search=${txHash}',
       accountPage: 'https://moon-runners.net/osmosis/mainnet/finder?search=${accountAddress}'
+    },
+    {
+      kind: 'Kynraze Explorer',
+      url: 'https://explorer.kynraze.com/osmosis',
+      txPage: 'https://explorer.kynraze.com/osmosis/tx/${txHash}',
+      accountPage: 'https://explorer.kynraze.com/osmosis/account/${accountAddress}',
+      validatorPage: 'https://explorer.kynraze.com/osmosis/validators/${validatorAddress}',
+      proposalPage: 'https://explorer.kynraze.com/osmosis/gov/${proposalId}',
+      blockPage: 'https://explorer.kynraze.com/osmosis/blocks/${blockHeight}'
     }
   ],
   keywords: ['dex']

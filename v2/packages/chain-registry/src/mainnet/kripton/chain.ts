@@ -64,6 +64,10 @@ const info: Chain = {
     rest: [{
         address: 'https://api.kripton.live',
         provider: 'KRIPTON'
+      }],
+    grpc: [{
+        address: 'api.kripton.live:443',
+        provider: 'KRIPTON'
       }]
   },
   explorers: [{

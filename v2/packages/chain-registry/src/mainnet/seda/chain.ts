@@ -215,6 +215,12 @@ const info: Chain = {
   },
   explorers: [
     {
+      kind: 'Mintscan',
+      url: 'https://mintscan.io/seda/',
+      txPage: 'https://mintscan.io/seda/tx/${txHash}',
+      accountPage: 'https://mintscan.io/seda/address/${accountAddress}'
+    },
+    {
       kind: 'TC Network',
       url: 'https://explorer.tcnetwork.io/seda',
       txPage: 'https://explorer.tcnetwork.io/seda/transaction/${txHash}'
@@ -224,30 +230,6 @@ const info: Chain = {
       url: 'https://explorer.seda.xyz/',
       txPage: 'https://explorer.seda.xyz/txs/${txHash}',
       accountPage: 'https://explorer.seda.xyz/account/${accountAddress}'
-    },
-    {
-      kind: 'explorers.guru',
-      url: 'https://seda.explorers.guru',
-      txPage: 'https://seda.explorers.guru/transaction/${txHash}',
-      accountPage: 'https://seda.explorers.guru/account/${accountAddress}'
-    },
-    {
-      kind: 'staking-explorer.com',
-      url: 'https://staking-explorer.com/explorer/seda',
-      txPage: 'https://staking-explorer.com/transaction.php?chain=seda&tx=${txHash}',
-      accountPage: 'https://staking-explorer.com/account.php?chain=seda&addr=${accountAddress}'
-    },
-    {
-      kind: 'Apple juice 🧃',
-      url: 'https://explorer.256x25.tech/seda-mainnet',
-      txPage: 'https://explorer.256x25.tech/seda-mainnet/tx/${txHash}',
-      accountPage: 'https://explorer.256x25.tech/seda-mainnet/account/${accountAddress}'
-    },
-    {
-      kind: '🚀 WHEN MOON 🌕 WHEN LAMBO 🔥',
-      url: 'https://explorer.whenmoonwhenlambo.money/seda',
-      txPage: 'https://explorer.whenmoonwhenlambo.money/seda/tx/${txHash}',
-      accountPage: 'https://explorer.whenmoonwhenlambo.money/seda/account/${accountAddress}'
     },
     {
       kind: 'Node39.TOP',

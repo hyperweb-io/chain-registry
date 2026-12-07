@@ -444,10 +444,13 @@ const info: Chain = {
       accountPage: 'https://explorer.nodestake.org/dymension/account/${accountAddress}'
     },
     {
-      kind: 'Kynraze',
+      kind: 'Kynraze Explorer',
       url: 'https://explorer.kynraze.com/dymension',
       txPage: 'https://explorer.kynraze.com/dymension/tx/${txHash}',
-      accountPage: 'https://explorer.kynraze.com/dymension/account/${accountAddress}'
+      accountPage: 'https://explorer.kynraze.com/dymension/account/${accountAddress}',
+      validatorPage: 'https://explorer.kynraze.com/dymension/validators/${validatorAddress}',
+      proposalPage: 'https://explorer.kynraze.com/dymension/gov/${proposalId}',
+      blockPage: 'https://explorer.kynraze.com/dymension/blocks/${blockHeight}'
     },
     {
       kind: 'Nodeist Explorer',

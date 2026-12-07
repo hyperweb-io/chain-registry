@@ -371,7 +371,6 @@ const info: AssetList = {
           },
           provider: 'Edgevana'
         }],
-      coingeckoId: 'edgevana-staked-sol',
       images: [{
           png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/_non-cosmos/solana/images/edgesol.png'
         }],
@@ -670,7 +669,6 @@ const info: AssetList = {
       logoURIs: {
         png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/_non-cosmos/solana/images/monkeys.png'
       },
-      coingeckoId: 'monkeys-2',
       images: [{
           png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/_non-cosmos/solana/images/monkeys.png'
         }]

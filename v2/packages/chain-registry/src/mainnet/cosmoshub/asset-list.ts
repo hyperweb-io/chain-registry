@@ -1632,6 +1632,80 @@ const info: AssetList = {
             circle: true
           }
         }]
+    },
+    {
+      description: 'Hydro\'s liquid staked ATOM.',
+      extendedDescription: 'hATOM is a liquid staking token for ATOM on the Cosmos Hub, built by Hydro.',
+      denomUnits: [{
+          denom: 'factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom',
+          exponent: 0
+        }, {
+          denom: 'hatom',
+          exponent: 6
+        }],
+      typeAsset: 'sdk.coin',
+      base: 'factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom',
+      name: 'Hydro Staked ATOM',
+      display: 'hatom',
+      symbol: 'hATOM',
+      traces: [{
+          type: 'liquid-stake',
+          counterparty: {
+            chainName: 'cosmoshub',
+            baseDenom: 'uatom'
+          },
+          provider: 'Hydro'
+        }],
+      logoURIs: {
+        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/hatom.png',
+        svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/hatom.svg'
+      },
+      images: [{
+          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/hatom.png',
+          svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/hatom.svg',
+          theme: {
+            circle: true
+          }
+        }],
+      socials: {
+        website: 'https://hydro.markets/hatom',
+        x: 'https://x.com/hydromarkets'
+      }
+    },
+    {
+      description: 'liATOM is a liquid staking token for ATOM on Cosmos Hub, issued by the liatom-hub CosmWasm contract through TokenFactory. Its value rises against ATOM as staking rewards accrue.',
+      denomUnits: [{
+          denom: 'factory/cosmos13mqp6tqu0pu4eeexshkx3k20hplf6z6z6pfkec3dqhdl73hg45mqmc79z0/liatom',
+          exponent: 0
+        }, {
+          denom: 'liatom',
+          exponent: 6
+        }],
+      typeAsset: 'sdk.coin',
+      base: 'factory/cosmos13mqp6tqu0pu4eeexshkx3k20hplf6z6z6pfkec3dqhdl73hg45mqmc79z0/liatom',
+      name: 'Liquid Staked ATOM',
+      display: 'liatom',
+      symbol: 'liATOM',
+      traces: [{
+          type: 'liquid-stake',
+          counterparty: {
+            chainName: 'cosmoshub',
+            baseDenom: 'uatom'
+          },
+          provider: 'Red Lion'
+        }],
+      logoURIs: {
+        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/liatom.png'
+      },
+      images: [{
+          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/liatom.png',
+          theme: {
+            circle: true
+          }
+        }],
+      socials: {
+        website: 'https://redlion.dev'
+      }
     }
   ]
 };

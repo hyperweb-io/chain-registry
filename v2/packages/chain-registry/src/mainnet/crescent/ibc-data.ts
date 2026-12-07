@@ -319,7 +319,7 @@ const info: IBCData[] = [
       connectionId: 'connection-61'
     },
     chain2: {
-      chainName: 'irisnet',
+      chainName: 'irisnet1',
       chainId: 'irishub-1',
       clientId: '07-tendermint-86',
       connectionId: 'connection-70'
@@ -336,8 +336,8 @@ const info: IBCData[] = [
         ordering: 'unordered',
         version: 'ics20-1',
         tags: {
-          preferred: true,
-          status: 'ACTIVE'
+          preferred: false,
+          status: 'INACTIVE'
         }
       }]
   },
