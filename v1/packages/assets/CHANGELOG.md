@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.70.731](https://github.com/hyperweb-io/chain-registry/compare/@chain-registry/assets@1.70.730...@chain-registry/assets@1.70.731) (2026-12-07)
+
+**Note:** Version bump only for package @chain-registry/assets
+
 ## [1.70.730](https://github.com/hyperweb-io/chain-registry/compare/@chain-registry/assets@1.70.729...@chain-registry/assets@1.70.730) (2026-11-30)
 
 **Note:** Version bump only for package @chain-registry/assets
