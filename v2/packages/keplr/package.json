@@ -1,6 +1,6 @@
 {
   "name": "@chain-registry/keplr",
-  "version": "2.0.290",
+  "version": "2.0.291",
   "author": "Dan Lynch <pyramation@gmail.com>",
   "description": "Chain Registry to Keplr",
   "main": "index.js",
@@ -24,7 +24,7 @@
     "@keplr-wallet/cosmos": "0.12.28",
     "@keplr-wallet/crypto": "0.12.28",
     "@types/semver": "^7.5.8",
-    "chain-registry": "^2.0.290",
+    "chain-registry": "^2.0.291",
     "semver": "^7.5.0"
   },
   "scripts": {
