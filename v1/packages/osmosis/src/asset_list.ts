@@ -392,7 +392,6 @@ const asset_list: AssetList = {
           denom: 'andr',
           exponent: 6
         }],
-      coingecko_id: 'andromeda-2',
       base: 'ibc/631DB9935E8523BDCF76B55129F5238A14C809CCB3B43AECC157DC19702F3F9E',
       name: 'Andr',
       display: 'andr',
@@ -3619,14 +3618,14 @@ const asset_list: AssetList = {
     {
       description: 'The IRIS token is the native governance token for the IrisNet chain.',
       denom_units: [{
-          denom: 'ibc/7C4D60AA95E5A7558B0A364860979CA34B7FF8AAF255B87AF9E879374470CEC0',
+          denom: 'ibc/E56531F1D827F47AB2BE539DBF37A71715F856D964C1F4C385E3755D27A23E4D',
           exponent: 0,
           aliases: ['uiris']
         }, {
           denom: 'iris',
           exponent: 6
         }],
-      base: 'ibc/7C4D60AA95E5A7558B0A364860979CA34B7FF8AAF255B87AF9E879374470CEC0',
+      base: 'ibc/E56531F1D827F47AB2BE539DBF37A71715F856D964C1F4C385E3755D27A23E4D',
       name: 'IRISnet',
       display: 'iris',
       symbol: 'IRIS',
@@ -3643,13 +3642,13 @@ const asset_list: AssetList = {
       traces: [{
           type: 'ibc',
           counterparty: {
-            channel_id: 'channel-3',
+            channel_id: 'channel-0',
             base_denom: 'uiris',
             chain_name: 'irisnet'
           },
           chain: {
-            channel_id: 'channel-6',
-            path: 'transfer/channel-6/uiris'
+            channel_id: 'channel-111109',
+            path: 'transfer/channel-111109/uiris'
           }
         }]
     },
@@ -4253,7 +4252,9 @@ const asset_list: AssetList = {
           }
         }],
       socials: {
-        website: 'https://kripton.live'
+        website: 'https://kripton.live',
+        x: 'https://x.com/KriptonChain',
+        github: 'https://github.com/Spielergamer-YT/kripton'
       },
       traces: [{
           type: 'ibc',
@@ -5708,7 +5709,6 @@ const asset_list: AssetList = {
       images: [{
           png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/optio/images/opt.png'
         }],
-      coingecko_id: 'optio',
       traces: [{
           type: 'ibc',
           counterparty: {
@@ -6096,7 +6096,6 @@ const asset_list: AssetList = {
           denom: 'andr',
           exponent: 6
         }],
-      coingecko_id: 'andromeda-2',
       base: 'ibc/631DB9935E8523BDCF76B55129F5238A14C809CCB3B43AECC157DC19702F3F9E',
       name: 'Andr',
       display: 'andr',
@@ -9323,14 +9322,14 @@ const asset_list: AssetList = {
     {
       description: 'The IRIS token is the native governance token for the IrisNet chain.',
       denom_units: [{
-          denom: 'ibc/7C4D60AA95E5A7558B0A364860979CA34B7FF8AAF255B87AF9E879374470CEC0',
+          denom: 'ibc/E56531F1D827F47AB2BE539DBF37A71715F856D964C1F4C385E3755D27A23E4D',
           exponent: 0,
           aliases: ['uiris']
         }, {
           denom: 'iris',
           exponent: 6
         }],
-      base: 'ibc/7C4D60AA95E5A7558B0A364860979CA34B7FF8AAF255B87AF9E879374470CEC0',
+      base: 'ibc/E56531F1D827F47AB2BE539DBF37A71715F856D964C1F4C385E3755D27A23E4D',
       name: 'IRISnet',
       display: 'iris',
       symbol: 'IRIS',
@@ -9347,13 +9346,13 @@ const asset_list: AssetList = {
       traces: [{
           type: 'ibc',
           counterparty: {
-            channel_id: 'channel-3',
+            channel_id: 'channel-0',
             base_denom: 'uiris',
             chain_name: 'irisnet'
           },
           chain: {
-            channel_id: 'channel-6',
-            path: 'transfer/channel-6/uiris'
+            channel_id: 'channel-111109',
+            path: 'transfer/channel-111109/uiris'
           }
         }]
     },
@@ -9957,7 +9956,9 @@ const asset_list: AssetList = {
           }
         }],
       socials: {
-        website: 'https://kripton.live'
+        website: 'https://kripton.live',
+        x: 'https://x.com/KriptonChain',
+        github: 'https://github.com/Spielergamer-YT/kripton'
       },
       traces: [{
           type: 'ibc',
@@ -11451,7 +11452,6 @@ const asset_list: AssetList = {
       images: [{
           png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/optio/images/opt.png'
         }],
-      coingecko_id: 'optio',
       traces: [{
           type: 'ibc',
           counterparty: {
@@ -11625,7 +11625,6 @@ const asset_list: AssetList = {
         'layer1',
         'DAO'
       ],
-      coingecko_id: 'paxi-network',
       socials: {
         website: 'https://paxinet.io',
         x: 'https://x.com/paxiweb3',
@@ -15195,7 +15194,6 @@ const asset_list: AssetList = {
         'layer1',
         'DAO'
       ],
-      coingecko_id: 'paxi-network',
       socials: {
         website: 'https://paxinet.io',
         x: 'https://x.com/paxiweb3',

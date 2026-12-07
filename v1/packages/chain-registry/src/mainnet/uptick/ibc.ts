@@ -28,7 +28,7 @@ const info: IBCInfo[] = [{
   }, {
     $schema: '../ibc_data.schema.json',
     chain_1: {
-      chain_name: 'irisnet',
+      chain_name: 'irisnet1',
       chain_id: 'irishub-1',
       client_id: '07-tendermint-93',
       connection_id: 'connection-72'
@@ -49,7 +49,11 @@ const info: IBCInfo[] = [{
           port_id: 'transfer'
         },
         ordering: 'unordered',
-        version: 'ics20-1'
+        version: 'ics20-1',
+        tags: {
+          preferred: false,
+          status: 'INACTIVE'
+        }
       }]
   }];
 export default info;

@@ -121,7 +121,7 @@ const info: IBCInfo[] = [
       connection_id: 'connection-197'
     },
     chain_2: {
-      chain_name: 'irisnet',
+      chain_name: 'irisnet1',
       chain_id: 'irishub-1',
       client_id: '07-tendermint-32',
       connection_id: 'connection-23'
@@ -136,7 +136,11 @@ const info: IBCInfo[] = [
           port_id: 'transfer'
         },
         ordering: 'unordered',
-        version: 'ics20-1'
+        version: 'ics20-1',
+        tags: {
+          preferred: false,
+          status: 'INACTIVE'
+        }
       }]
   },
   {

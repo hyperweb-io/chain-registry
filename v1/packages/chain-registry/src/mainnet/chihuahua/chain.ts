@@ -63,10 +63,6 @@ const info: Chain = {
         provider: 'Chihuahua'
       },
       {
-        address: 'https://chihuahua-rpc.kleomedes.network',
-        provider: 'Kleomedes'
-      },
-      {
         address: 'https://chihuahua-mainnet-rpc.autostake.com:443',
         provider: 'AutoStake 🛡️ Slash Protected'
       },
@@ -99,10 +95,6 @@ const info: Chain = {
       {
         address: 'https://chihuahua-api.polkachu.com',
         provider: 'Polkachu'
-      },
-      {
-        address: 'https://chihuahua-api.kleomedes.network',
-        provider: 'Kleomedes'
       },
       {
         address: 'https://chihuahua-mainnet-lcd.autostake.com:443',

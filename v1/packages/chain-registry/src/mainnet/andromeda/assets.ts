@@ -11,7 +11,6 @@ const info: AssetList = {
           denom: 'andr',
           exponent: 6
         }],
-      coingecko_id: 'andromeda-2',
       base: 'uandr',
       name: 'Andr',
       display: 'andr',

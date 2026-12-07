@@ -471,6 +471,15 @@ const info: Chain = {
       validator_page: 'https://bitbasic.com/celestia/validators/${validatorAddress}',
       proposal_page: 'https://bitbasic.com/celestia/proposals/${proposalId}',
       block_page: 'https://bitbasic.com/celestia/blocks/${blockHeight}'
+    },
+    {
+      kind: 'Kynraze Explorer',
+      url: 'https://explorer.kynraze.com/celestia',
+      tx_page: 'https://explorer.kynraze.com/celestia/tx/${txHash}',
+      account_page: 'https://explorer.kynraze.com/celestia/account/${accountAddress}',
+      validator_page: 'https://explorer.kynraze.com/celestia/validators/${validatorAddress}',
+      proposal_page: 'https://explorer.kynraze.com/celestia/gov/${proposalId}',
+      block_page: 'https://explorer.kynraze.com/celestia/blocks/${blockHeight}'
     }
   ],
   images: [{

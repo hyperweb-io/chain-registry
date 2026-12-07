@@ -129,43 +129,6 @@ const assets: AssetList = {
         }]
     },
     {
-      description: 'The IRIS token is the native governance token for the IrisNet chain.',
-      denom_units: [{
-          denom: 'ibc/4E06CF24FEBFB3F5AF645377DCC0B70AA6183BAF6B918B8B6243FCDEB7D38118',
-          exponent: 0,
-          aliases: ['uiris']
-        }, {
-          denom: 'iris',
-          exponent: 6
-        }],
-      base: 'ibc/4E06CF24FEBFB3F5AF645377DCC0B70AA6183BAF6B918B8B6243FCDEB7D38118',
-      name: 'IRISnet',
-      display: 'iris',
-      symbol: 'IRIS',
-      logo_URIs: {
-        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png',
-        svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg'
-      },
-      coingecko_id: 'iris-network',
-      images: [{
-          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png',
-          svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg'
-        }],
-      type_asset: 'sdk.coin',
-      traces: [{
-          type: 'ibc',
-          counterparty: {
-            channel_id: 'channel-68',
-            base_denom: 'uiris',
-            chain_name: 'irisnet'
-          },
-          chain: {
-            channel_id: 'channel-28',
-            path: 'transfer/channel-28/uiris'
-          }
-        }]
-    },
-    {
       description: 'Kujira is a decentralized finance (DeFi) platform offering a suite of tools and services for managing and optimizing digital assets and investments.',
       denom_units: [{
           denom: 'ibc/662914D0C1CEBCB070C68F061D035E8B10A07C79AB286E7342C85F3BE74612C5',
@@ -412,43 +375,6 @@ const assets: AssetList = {
           chain: {
             channel_id: 'channel-3',
             path: 'transfer/channel-3/uatom'
-          }
-        }]
-    },
-    {
-      description: 'The IRIS token is the native governance token for the IrisNet chain.',
-      denom_units: [{
-          denom: 'ibc/4E06CF24FEBFB3F5AF645377DCC0B70AA6183BAF6B918B8B6243FCDEB7D38118',
-          exponent: 0,
-          aliases: ['uiris']
-        }, {
-          denom: 'iris',
-          exponent: 6
-        }],
-      base: 'ibc/4E06CF24FEBFB3F5AF645377DCC0B70AA6183BAF6B918B8B6243FCDEB7D38118',
-      name: 'IRISnet',
-      display: 'iris',
-      symbol: 'IRIS',
-      logo_URIs: {
-        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png',
-        svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg'
-      },
-      coingecko_id: 'iris-network',
-      images: [{
-          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png',
-          svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg'
-        }],
-      type_asset: 'sdk.coin',
-      traces: [{
-          type: 'ibc',
-          counterparty: {
-            channel_id: 'channel-68',
-            base_denom: 'uiris',
-            chain_name: 'irisnet'
-          },
-          chain: {
-            channel_id: 'channel-28',
-            path: 'transfer/channel-28/uiris'
           }
         }]
     },

@@ -44,7 +44,8 @@ const info: Chain = {
     },
     consensus: {
       type: 'cometbft'
-    }
+    },
+    tag: 'zetaphyd-a5698832d273'
   },
   logo_URIs: {
     png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/zetaphy/images/zetaphy.png'

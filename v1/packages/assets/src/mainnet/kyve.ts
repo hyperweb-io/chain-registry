@@ -12,7 +12,6 @@ const assets: AssetList = {
           denom: 'andr',
           exponent: 6
         }],
-      coingecko_id: 'andromeda-2',
       base: 'ibc/58EDC95E791161D711F4CF012ACF30A5DA8DDEB40A484F293A52B1968903F643',
       name: 'Andr',
       display: 'andr',
@@ -88,7 +87,6 @@ const assets: AssetList = {
           denom: 'andr',
           exponent: 6
         }],
-      coingecko_id: 'andromeda-2',
       base: 'ibc/58EDC95E791161D711F4CF012ACF30A5DA8DDEB40A484F293A52B1968903F643',
       name: 'Andr',
       display: 'andr',

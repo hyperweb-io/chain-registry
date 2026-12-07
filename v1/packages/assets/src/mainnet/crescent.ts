@@ -862,43 +862,6 @@ const assets: AssetList = {
         }]
     },
     {
-      description: 'The IRIS token is the native governance token for the IrisNet chain.',
-      denom_units: [{
-          denom: 'ibc/65CE3A1EC2EE4CAAC202494AE4E857D60704C46CE4770AD8BD80E41429618D58',
-          exponent: 0,
-          aliases: ['uiris']
-        }, {
-          denom: 'iris',
-          exponent: 6
-        }],
-      base: 'ibc/65CE3A1EC2EE4CAAC202494AE4E857D60704C46CE4770AD8BD80E41429618D58',
-      name: 'IRISnet',
-      display: 'iris',
-      symbol: 'IRIS',
-      logo_URIs: {
-        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png',
-        svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg'
-      },
-      coingecko_id: 'iris-network',
-      images: [{
-          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png',
-          svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg'
-        }],
-      type_asset: 'sdk.coin',
-      traces: [{
-          type: 'ibc',
-          counterparty: {
-            channel_id: 'channel-37',
-            base_denom: 'uiris',
-            chain_name: 'irisnet'
-          },
-          chain: {
-            channel_id: 'channel-37',
-            path: 'transfer/channel-37/uiris'
-          }
-        }]
-    },
-    {
       description: 'Jackal Network is a decentralized storage platform that aims to provide secure, private, and efficient data storage solutions on the blockchain.',
       denom_units: [{
           denom: 'ibc/531804EA11DBF043843E20CC6498B5C4C2B19726A33891CAB919545DD3D612E0',
@@ -2837,43 +2800,6 @@ const assets: AssetList = {
           chain: {
             channel_id: 'channel-23',
             path: 'transfer/channel-23/inj1fzquxxxam59z6fzewy2hvvreeh3m04x83zg4vv'
-          }
-        }]
-    },
-    {
-      description: 'The IRIS token is the native governance token for the IrisNet chain.',
-      denom_units: [{
-          denom: 'ibc/65CE3A1EC2EE4CAAC202494AE4E857D60704C46CE4770AD8BD80E41429618D58',
-          exponent: 0,
-          aliases: ['uiris']
-        }, {
-          denom: 'iris',
-          exponent: 6
-        }],
-      base: 'ibc/65CE3A1EC2EE4CAAC202494AE4E857D60704C46CE4770AD8BD80E41429618D58',
-      name: 'IRISnet',
-      display: 'iris',
-      symbol: 'IRIS',
-      logo_URIs: {
-        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png',
-        svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg'
-      },
-      coingecko_id: 'iris-network',
-      images: [{
-          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png',
-          svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg'
-        }],
-      type_asset: 'sdk.coin',
-      traces: [{
-          type: 'ibc',
-          counterparty: {
-            channel_id: 'channel-37',
-            base_denom: 'uiris',
-            chain_name: 'irisnet'
-          },
-          chain: {
-            channel_id: 'channel-37',
-            path: 'transfer/channel-37/uiris'
           }
         }]
     },

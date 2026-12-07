@@ -289,43 +289,6 @@ const assets: AssetList = {
         }]
     },
     {
-      description: 'The IRIS token is the native governance token for the IrisNet chain.',
-      denom_units: [{
-          denom: 'ibc/D3B29CFA1D8935DB99D71C6542BC38127EC4E7CE402755B774B8E1CC588E58BF',
-          exponent: 0,
-          aliases: ['uiris']
-        }, {
-          denom: 'iris',
-          exponent: 6
-        }],
-      base: 'ibc/D3B29CFA1D8935DB99D71C6542BC38127EC4E7CE402755B774B8E1CC588E58BF',
-      name: 'IRISnet',
-      display: 'iris',
-      symbol: 'IRIS',
-      logo_URIs: {
-        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png',
-        svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg'
-      },
-      coingecko_id: 'iris-network',
-      images: [{
-          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png',
-          svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg'
-        }],
-      type_asset: 'sdk.coin',
-      traces: [{
-          type: 'ibc',
-          counterparty: {
-            channel_id: 'channel-9',
-            base_denom: 'uiris',
-            chain_name: 'irisnet'
-          },
-          chain: {
-            channel_id: 'channel-11',
-            path: 'transfer/channel-11/uiris'
-          }
-        }]
-    },
-    {
       description: 'The native token of JUNO Chain',
       denom_units: [{
           denom: 'ibc/1849A429022CBAAB619074CA4412D0016F262218BE6DD828BA8A3DD97D6B52BB',
@@ -1051,43 +1014,6 @@ const assets: AssetList = {
           chain: {
             channel_id: 'channel-125',
             path: 'transfer/channel-125/peaka'
-          }
-        }]
-    },
-    {
-      description: 'The IRIS token is the native governance token for the IrisNet chain.',
-      denom_units: [{
-          denom: 'ibc/D3B29CFA1D8935DB99D71C6542BC38127EC4E7CE402755B774B8E1CC588E58BF',
-          exponent: 0,
-          aliases: ['uiris']
-        }, {
-          denom: 'iris',
-          exponent: 6
-        }],
-      base: 'ibc/D3B29CFA1D8935DB99D71C6542BC38127EC4E7CE402755B774B8E1CC588E58BF',
-      name: 'IRISnet',
-      display: 'iris',
-      symbol: 'IRIS',
-      logo_URIs: {
-        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png',
-        svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg'
-      },
-      coingecko_id: 'iris-network',
-      images: [{
-          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png',
-          svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg'
-        }],
-      type_asset: 'sdk.coin',
-      traces: [{
-          type: 'ibc',
-          counterparty: {
-            channel_id: 'channel-9',
-            base_denom: 'uiris',
-            chain_name: 'irisnet'
-          },
-          chain: {
-            channel_id: 'channel-11',
-            path: 'transfer/channel-11/uiris'
           }
         }]
     },

@@ -263,43 +263,6 @@ const assets: AssetList = {
         }]
     },
     {
-      description: 'The IRIS token is the native governance token for the IrisNet chain.',
-      denom_units: [{
-          denom: 'ibc/AC23F67B4F1EB50F6E0AC67BFAEA442505A601FDA51182C9E821FD6CDB110F23',
-          exponent: 0,
-          aliases: ['uiris']
-        }, {
-          denom: 'iris',
-          exponent: 6
-        }],
-      base: 'ibc/AC23F67B4F1EB50F6E0AC67BFAEA442505A601FDA51182C9E821FD6CDB110F23',
-      name: 'IRISnet',
-      display: 'iris',
-      symbol: 'IRIS',
-      logo_URIs: {
-        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png',
-        svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg'
-      },
-      coingecko_id: 'iris-network',
-      images: [{
-          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png',
-          svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg'
-        }],
-      type_asset: 'sdk.coin',
-      traces: [{
-          type: 'ibc',
-          counterparty: {
-            channel_id: 'channel-17',
-            base_denom: 'uiris',
-            chain_name: 'irisnet'
-          },
-          chain: {
-            channel_id: 'channel-9',
-            path: 'transfer/channel-9/uiris'
-          }
-        }]
-    },
-    {
       description: 'Utility token for decentralized scientific computing. Used to pay provider nodes for executing computational jobs including N-body simulations, orbital analysis, and large-scale parameter searches.',
       denom_units: [{
           denom: 'ibc/A85ACA68D4EBB931256F86A5360F93CAA4B9102F39FED10CC3A7C57328D4AD34',
@@ -839,43 +802,6 @@ const assets: AssetList = {
           chain: {
             channel_id: 'channel-55',
             path: 'transfer/channel-55/udec'
-          }
-        }]
-    },
-    {
-      description: 'The IRIS token is the native governance token for the IrisNet chain.',
-      denom_units: [{
-          denom: 'ibc/AC23F67B4F1EB50F6E0AC67BFAEA442505A601FDA51182C9E821FD6CDB110F23',
-          exponent: 0,
-          aliases: ['uiris']
-        }, {
-          denom: 'iris',
-          exponent: 6
-        }],
-      base: 'ibc/AC23F67B4F1EB50F6E0AC67BFAEA442505A601FDA51182C9E821FD6CDB110F23',
-      name: 'IRISnet',
-      display: 'iris',
-      symbol: 'IRIS',
-      logo_URIs: {
-        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png',
-        svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg'
-      },
-      coingecko_id: 'iris-network',
-      images: [{
-          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png',
-          svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg'
-        }],
-      type_asset: 'sdk.coin',
-      traces: [{
-          type: 'ibc',
-          counterparty: {
-            channel_id: 'channel-17',
-            base_denom: 'uiris',
-            chain_name: 'irisnet'
-          },
-          chain: {
-            channel_id: 'channel-9',
-            path: 'transfer/channel-9/uiris'
           }
         }]
     },

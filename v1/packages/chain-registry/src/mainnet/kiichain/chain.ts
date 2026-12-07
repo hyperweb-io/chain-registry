@@ -79,6 +79,11 @@ const info: Chain = {
     png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/kiichain/images/kii.png'
   },
   explorers: [{
+      kind: 'Mintscan',
+      url: 'https://mintscan.io/kii/',
+      tx_page: 'https://mintscan.io/kii/tx/${txHash}',
+      account_page: 'https://mintscan.io/kii/address/${accountAddress}'
+    }, {
       kind: 'custom',
       url: 'https://explorer.kiichain.io',
       account_page: 'https://explorer.kiichain.io/address/${accountAddress}'

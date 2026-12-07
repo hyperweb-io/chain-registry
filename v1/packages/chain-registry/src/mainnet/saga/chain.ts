@@ -218,6 +218,15 @@ const info: Chain = {
       url: 'https://explorer.nodestake.org/saga',
       tx_page: 'https://explorer.nodestake.org/saga/tx/${txHash}',
       account_page: 'https://explorer.nodestake.org/saga/account/${accountAddress}'
+    },
+    {
+      kind: 'Kynraze Explorer',
+      url: 'https://explorer.kynraze.com/saga',
+      tx_page: 'https://explorer.kynraze.com/saga/tx/${txHash}',
+      account_page: 'https://explorer.kynraze.com/saga/account/${accountAddress}',
+      validator_page: 'https://explorer.kynraze.com/saga/validators/${validatorAddress}',
+      proposal_page: 'https://explorer.kynraze.com/saga/gov/${proposalId}',
+      block_page: 'https://explorer.kynraze.com/saga/blocks/${blockHeight}'
     }
   ],
   images: [{

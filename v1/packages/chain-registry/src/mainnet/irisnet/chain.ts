@@ -6,7 +6,8 @@ const info: Chain = {
   network_type: 'mainnet',
   pretty_name: 'IRISnet',
   chain_type: 'cosmos',
-  chain_id: 'irishub-1',
+  chain_id: 'irishub-2',
+  pre_fork_chain_name: 'irisnet1',
   bech32_prefix: 'iaa',
   daemon_name: 'iris',
   node_home: '$HOME/.iris',
@@ -27,10 +28,10 @@ const info: Chain = {
   },
   codebase: {
     git_repo: 'https://github.com/irisnet/irishub',
-    recommended_version: 'v2.0.3',
-    compatible_versions: ['v2.0.3'],
+    recommended_version: 'v5.0.0',
+    compatible_versions: ['v5.0.0'],
     genesis: {
-      genesis_url: 'https://raw.githubusercontent.com/irisnet/mainnet/master/config/genesis.json'
+      genesis_url: 'https://irishub-snapshot.oss-ap-southeast-1.aliyuncs.com/genesis.json'
     }
   },
   logo_URIs: {
@@ -39,10 +40,16 @@ const info: Chain = {
   },
   apis: {
     rpc: [{
+        address: 'https://rpc.irishub-2.irisnet.org',
+        provider: 'IRISnet'
+      }, {
         address: 'https://mainnet-iris-rpc.konsortech.xyz',
         provider: 'KonsorTech'
       }],
     rest: [{
+        address: 'https://api.irishub-2.irisnet.org',
+        provider: 'IRISnet'
+      }, {
         address: 'https://mainnet-iris-api.konsortech.xyz',
         provider: 'KonsorTech'
       }],
@@ -54,27 +61,33 @@ const info: Chain = {
   },
   explorers: [
     {
+      kind: 'IRIScan',
+      url: 'https://irisscan.io/',
+      tx_page: 'https://irisscan.io/#/txs/${txHash}',
+      account_page: 'https://irisscan.io/#/address/${accountAddress}'
+    },
+    {
+      kind: 'Valopers',
+      url: 'https://iris.valopers.com/',
+      tx_page: 'https://iris.valopers.com/transactions/${txHash}',
+      account_page: 'https://iris.valopers.com/account/${accountAddress}'
+    },
+    {
+      kind: 'KonsorTech',
+      url: 'https://explorer.konsortech.xyz/iris',
+      tx_page: 'https://explorer.konsortech.xyz/iris/tx/${txHash}'
+    },
+    {
       kind: 'ezstaking',
       url: 'https://ezstaking.app/irisnet',
       tx_page: 'https://ezstaking.app/irisnet/txs/${txHash}',
       account_page: 'https://ezstaking.app/irisnet/account/${accountAddress}'
     },
     {
-      kind: 'mintscan',
-      url: 'https://www.mintscan.io/iris',
-      tx_page: 'https://www.mintscan.io/iris/transactions/${txHash}',
-      account_page: 'https://www.mintscan.io/iris/accounts/${accountAddress}'
-    },
-    {
-      kind: 'ping.pub',
-      url: 'https://ping.pub/iris-network',
-      tx_page: 'https://ping.pub/iris-network/tx/${txHash}'
-    },
-    {
-      kind: 'staking-explorer.com',
-      url: 'https://staking-explorer.com/explorer/irisnet',
-      tx_page: 'https://staking-explorer.com/transaction.php?chain=irisnet&tx=${txHash}',
-      account_page: 'https://staking-explorer.com/account.php?chain=irisnet&addr=${accountAddress}'
+      kind: 'Stakeflow',
+      url: 'https://stakeflow.io/irisnet',
+      tx_page: 'https://stakeflow.io/irisnet/transactions/${txHash}',
+      account_page: 'https://stakeflow.io/irisnet/accounts/${accountAddress}'
     },
     {
       kind: 'atomscan',
@@ -83,30 +96,9 @@ const info: Chain = {
       account_page: 'https://atomscan.com/iris-network/accounts/${accountAddress}'
     },
     {
-      kind: 'Stakeflow',
-      url: 'https://stakeflow.io/irisnet',
-      account_page: 'https://stakeflow.io/irisnet/accounts/${accountAddress}'
-    },
-    {
-      kind: 'Nodeist Explorer',
-      url: 'https://exp.nodeist.net/iris',
-      tx_page: 'https://exp.nodeist.net/iris/tx/${txHash}'
-    },
-    {
-      kind: 'L0vd.com ❤️',
-      url: 'https://explorers.l0vd.com/iris-mainnet',
-      tx_page: 'https://explorers.l0vd.com/iris-mainnet/tx/${txHash}'
-    },
-    {
-      kind: 'KonsorTech',
-      url: 'https://explorer.konsortech.xyz/iris',
-      tx_page: 'https://explorer.konsortech.xyz/iris/tx/${txHash}'
-    },
-    {
-      kind: 'Valopers',
-      url: 'https://iris.valopers.com/',
-      tx_page: 'https://iris.valopers.com/transactions/${txHash}',
-      account_page: 'https://iris.valopers.com/account/${accountAddress}'
+      kind: 'ping.pub',
+      url: 'https://ping.pub/iris',
+      tx_page: 'https://ping.pub/iris/tx/${txHash}'
     }
   ],
   images: [{

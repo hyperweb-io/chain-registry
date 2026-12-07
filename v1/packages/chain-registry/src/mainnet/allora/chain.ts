@@ -84,6 +84,11 @@ const info: Chain = {
       }]
   },
   explorers: [{
+      kind: 'Mintscan',
+      url: 'https://mintscan.io/allora/',
+      tx_page: 'https://mintscan.io/allora/tx/${txHash}',
+      account_page: 'https://mintscan.io/allora/address/${accountAddress}'
+    }, {
       kind: 'Allora Studio',
       url: 'https://explorer.allora.network',
       tx_page: 'https://explorer.allora.network/explorer/transactions/${txHash}',

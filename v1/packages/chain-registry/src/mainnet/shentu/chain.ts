@@ -264,6 +264,15 @@ const info: Chain = {
       url: 'https://moon-runners.net/shentu/mainnet',
       tx_page: 'https://moon-runners.net/shentu/mainnet/finder?search=${txHash}',
       account_page: 'https://moon-runners.net/shentu/mainnet/finder?search=${accountAddress}'
+    },
+    {
+      kind: 'Kynraze Explorer',
+      url: 'https://explorer.kynraze.com/shentu',
+      tx_page: 'https://explorer.kynraze.com/shentu/tx/${txHash}',
+      account_page: 'https://explorer.kynraze.com/shentu/account/${accountAddress}',
+      validator_page: 'https://explorer.kynraze.com/shentu/validators/${validatorAddress}',
+      proposal_page: 'https://explorer.kynraze.com/shentu/gov/${proposalId}',
+      block_page: 'https://explorer.kynraze.com/shentu/blocks/${blockHeight}'
     }
   ],
   images: [{
