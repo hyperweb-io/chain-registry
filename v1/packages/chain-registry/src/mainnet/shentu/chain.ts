@@ -279,18 +279,31 @@ const info: Chain = {
       png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/shentu/images/ctk.png',
       svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/shentu/images/ctk.svg'
     }],
-  snapshots: [{
+  snapshots: [
+    {
       url: 'https://polkachu.com/tendermint_snapshots/shentu',
       type: 'pruned',
       compression: 'lz4',
       checksum_available: false,
       provider: 'Polkachu'
-    }, {
+    },
+    {
       url: 'https://kleomedes.cloud/chains/shentu',
       latest_url: 'https://api.kleomedes.network/api/v2/snapshots/shentu/latest',
       type: 'pruned',
       compression: 'zstd',
       provider: 'Kleomedes'
-    }]
+    },
+    {
+      url: 'https://snapshot.kynraze.com/shentu/shentu_latest.tar.lz4',
+      latest_url: 'https://snapshot.kynraze.com/shentu/shentu_latest.tar.lz4',
+      type: 'pruned',
+      db_backend: 'goleveldb',
+      frequency: 'every 30m',
+      compression: 'lz4',
+      checksum_available: true,
+      provider: 'Kynraze'
+    }
+  ]
 };
 export default info;

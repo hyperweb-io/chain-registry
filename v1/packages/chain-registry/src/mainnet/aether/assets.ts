@@ -1,0 +1,36 @@
+import { AssetList } from '@chain-registry/types';
+const info: AssetList = {
+  $schema: '../assetlist.schema.json',
+  chain_name: 'aether',
+  assets: [{
+      description: 'The native token of Aether, paid to native proof-of-work miners and used for fees.',
+      denom_units: [{
+          denom: 'uaeth',
+          exponent: 0
+        }, {
+          denom: 'aeth',
+          exponent: 6
+        }],
+      type_asset: 'sdk.coin',
+      base: 'uaeth',
+      name: 'Aether',
+      display: 'aeth',
+      symbol: 'AETH',
+      logo_URIs: {
+        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.png',
+        svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.svg'
+      },
+      images: [{
+          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.png',
+          svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.svg',
+          theme: {
+            dark_mode: true
+          }
+        }],
+      socials: {
+        website: 'https://explorer.aethchain.org',
+        x: 'https://x.com/BuildAether'
+      }
+    }]
+};
+export default info;

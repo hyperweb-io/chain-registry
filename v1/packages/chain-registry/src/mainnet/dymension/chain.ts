@@ -67,10 +67,6 @@ const info: Chain = {
         provider: 'Lavender.Five Nodes 🐝'
       },
       {
-        address: 'https://dymension-rpc.kynraze.com',
-        provider: 'Kynraze'
-      },
-      {
         address: 'https://m-dymension.rpc.utsa.tech',
         provider: 'lesnik | UTSA'
       },
@@ -189,10 +185,6 @@ const info: Chain = {
         provider: 'Lavender.Five Nodes 🐝'
       },
       {
-        address: 'https://dymension-api.kynraze.com',
-        provider: 'Kynraze'
-      },
-      {
         address: 'https://m-dymension.api.utsa.tech',
         provider: 'lesnik | UTSA'
       },
@@ -305,10 +297,6 @@ const info: Chain = {
       {
         address: 'dymension.lavenderfive.com:443',
         provider: 'Lavender.Five Nodes 🐝'
-      },
-      {
-        address: 'dymension-grpc.kynraze.com:77',
-        provider: 'Kynraze'
       },
       {
         address: 'https://grpc-dymension.nodeist.net',
@@ -513,17 +501,30 @@ const info: Chain = {
       account_page: 'https://explorer.crouton.digital/mainnets/dymension/account/${accountAddress}'
     }
   ],
-  snapshots: [{
+  snapshots: [
+    {
       url: 'https://polkachu.com/tendermint_snapshots/dymension',
       type: 'pruned',
       compression: 'lz4',
       checksum_available: false,
       provider: 'Polkachu'
-    }, {
+    },
+    {
       provider: 'Crouton Digital',
       url: 'https://storage.crouton.digital/mainnet/dymension/snapshots/dymension_latest.tar.lz4',
       type: 'pruned',
       compression: 'lz4'
-    }]
+    },
+    {
+      url: 'https://snapshot.kynraze.com/dymension/dymension_latest.tar.lz4',
+      latest_url: 'https://snapshot.kynraze.com/dymension/dymension_latest.tar.lz4',
+      type: 'pruned',
+      db_backend: 'goleveldb',
+      frequency: 'every 30m',
+      compression: 'lz4',
+      checksum_available: true,
+      provider: 'Kynraze'
+    }
+  ]
 };
 export default info;

@@ -77,10 +77,6 @@ const info: Chain = {
         provider: 'NodeStake'
       },
       {
-        address: 'https://planq-rpc.kynraze.com',
-        provider: 'Kynraze'
-      },
-      {
         address: 'https://rpc.planq.indonode.net',
         provider: 'Indonode'
       },
@@ -121,10 +117,6 @@ const info: Chain = {
       {
         address: 'https://api.planq.nodestake.org',
         provider: 'NodeStake'
-      },
-      {
-        address: 'https://planq-api.kynraze.com',
-        provider: 'Kynraze'
       },
       {
         address: 'https://api.planq.indonode.net',
@@ -274,11 +266,6 @@ const info: Chain = {
       kind: 'Roomit',
       url: 'https://explorer.tendermint.roomit.xyz/planq-mainnet',
       tx_page: 'https://explorer.tendermint.roomit.xyz/planq-mainnet/transaction/${txHash}'
-    },
-    {
-      kind: 'Kynraze',
-      url: 'https://explorer.kynraze.com/planq',
-      tx_page: 'https://explorer.kynraze.com/planq/tx/${txHash}'
     },
     {
       kind: 'THE EXPLORER',

@@ -130,6 +130,49 @@ const assets: AssetList = {
         }]
     },
     {
+      description: 'The native token of Aether, paid to native proof-of-work miners and used for fees.',
+      denom_units: [{
+          denom: 'ibc/62C9E4AC40315320C5A0FA458DD40855F0980CA8D11B03BC790C6260FBD88E87',
+          exponent: 0,
+          aliases: ['uaeth']
+        }, {
+          denom: 'aeth',
+          exponent: 6
+        }],
+      type_asset: 'sdk.coin',
+      base: 'ibc/62C9E4AC40315320C5A0FA458DD40855F0980CA8D11B03BC790C6260FBD88E87',
+      name: 'Aether',
+      display: 'aeth',
+      symbol: 'AETH',
+      logo_URIs: {
+        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.png',
+        svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.svg'
+      },
+      images: [{
+          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.png',
+          svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.svg',
+          theme: {
+            dark_mode: true
+          }
+        }],
+      socials: {
+        website: 'https://explorer.aethchain.org',
+        x: 'https://x.com/BuildAether'
+      },
+      traces: [{
+          type: 'ibc',
+          counterparty: {
+            channel_id: 'channel-0',
+            base_denom: 'uaeth',
+            chain_name: 'aether'
+          },
+          chain: {
+            channel_id: 'channel-111112',
+            path: 'transfer/channel-111112/uaeth'
+          }
+        }]
+    },
+    {
       description: 'Agoric is a smart contract platform that uses JavaScript to enable developers to build secure and scalable decentralized applications (dApps) easily.',
       denom_units: [{
           denom: 'ibc/2DA9C149E9AD2BD27FEFA635458FB37093C256C1A940392634A16BEA45262604',
@@ -5830,6 +5873,49 @@ const assets: AssetList = {
           chain: {
             channel_id: 'channel-91942',
             path: 'transfer/channel-91942/uaaron'
+          }
+        }]
+    },
+    {
+      description: 'The native token of Aether, paid to native proof-of-work miners and used for fees.',
+      denom_units: [{
+          denom: 'ibc/62C9E4AC40315320C5A0FA458DD40855F0980CA8D11B03BC790C6260FBD88E87',
+          exponent: 0,
+          aliases: ['uaeth']
+        }, {
+          denom: 'aeth',
+          exponent: 6
+        }],
+      type_asset: 'sdk.coin',
+      base: 'ibc/62C9E4AC40315320C5A0FA458DD40855F0980CA8D11B03BC790C6260FBD88E87',
+      name: 'Aether',
+      display: 'aeth',
+      symbol: 'AETH',
+      logo_URIs: {
+        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.png',
+        svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.svg'
+      },
+      images: [{
+          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.png',
+          svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/aether/images/aether.svg',
+          theme: {
+            dark_mode: true
+          }
+        }],
+      socials: {
+        website: 'https://explorer.aethchain.org',
+        x: 'https://x.com/BuildAether'
+      },
+      traces: [{
+          type: 'ibc',
+          counterparty: {
+            channel_id: 'channel-0',
+            base_denom: 'uaeth',
+            chain_name: 'aether'
+          },
+          chain: {
+            channel_id: 'channel-111112',
+            path: 'transfer/channel-111112/uaeth'
           }
         }]
     },

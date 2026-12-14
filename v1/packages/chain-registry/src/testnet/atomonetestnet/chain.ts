@@ -78,6 +78,14 @@ const info: Chain = {
       {
         address: 'https://atomone-testnet-rpc.cogwheel.zone',
         provider: 'Cogwheel ⚙️'
+      },
+      {
+        address: 'https://atomone-testnet-rpc.hazennetworksolutions.com',
+        provider: 'Hazen Network Solutions'
+      },
+      {
+        address: 'https://atomone-testnet-rpc.kynraze.com',
+        provider: 'Kynraze'
       }
     ],
     rest: [
@@ -92,6 +100,14 @@ const info: Chain = {
       {
         address: 'https://atomone-testnet-api.cogwheel.zone',
         provider: 'Cogwheel ⚙️'
+      },
+      {
+        address: 'https://atomone-testnet-api.hazennetworksolutions.com',
+        provider: 'Hazen Network Solutions'
+      },
+      {
+        address: 'https://atomone-testnet-api.kynraze.com',
+        provider: 'Kynraze'
       }
     ],
     grpc: [
@@ -106,6 +122,14 @@ const info: Chain = {
       {
         address: 'atomone-testnet-grpc.cogwheel.zone:443',
         provider: 'Cogwheel ⚙️'
+      },
+      {
+        address: 'atomone-testnet-grpc.hazennetworksolutions.com:443',
+        provider: 'Hazen Network Solutions'
+      },
+      {
+        address: 'https://atomone-testnet-grpc.kynraze.com',
+        provider: 'Kynraze'
       }
     ]
   },
@@ -148,11 +172,30 @@ const info: Chain = {
       validator_page: 'https://explorer.kynraze.com/atomone-testnet/validators/${validatorAddress}',
       proposal_page: 'https://explorer.kynraze.com/atomone-testnet/gov/${proposalId}',
       block_page: 'https://explorer.kynraze.com/atomone-testnet/blocks/${blockHeight}'
+    },
+    {
+      kind: 'Hazen Explorer',
+      url: 'https://explorer.hazennetworksolutions.com/atomone-testnet/',
+      tx_page: 'https://explorer.hazennetworksolutions.com/atomone-testnet/tx/?hash=${txHash}',
+      account_page: 'https://explorer.hazennetworksolutions.com/atomone-testnet/account/?address=${accountAddress}',
+      validator_page: 'https://explorer.hazennetworksolutions.com/atomone-testnet/validator/?address=${validatorAddress}',
+      proposal_page: 'https://explorer.hazennetworksolutions.com/atomone-testnet/proposal/?id=${proposalId}',
+      block_page: 'https://explorer.hazennetworksolutions.com/atomone-testnet/block/?height=${blockHeight}'
     }
   ],
   images: [{
       png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/atomone/images/atomone.png',
       svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/atomone/images/atomone.svg'
+    }],
+  snapshots: [{
+      url: 'https://snapshot.kynraze.com/testnet/atomone/atomone_latest.tar.lz4',
+      latest_url: 'https://snapshot.kynraze.com/testnet/atomone/atomone_latest.tar.lz4',
+      type: 'pruned',
+      db_backend: 'goleveldb',
+      frequency: 'every 30m',
+      compression: 'lz4',
+      checksum_available: true,
+      provider: 'Kynraze'
     }]
 };
 export default info;

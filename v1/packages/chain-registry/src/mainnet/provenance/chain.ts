@@ -126,20 +126,13 @@ const info: Chain = {
         provider: 'Kleomedes'
       }
     ],
-    grpc: [
-      {
-        address: 'provenance-grpc.panthea.eu:16780',
-        provider: 'Panthea EU'
-      },
-      {
+    grpc: [{
         address: 'provenance-grpc.polkachu.com:27090',
         provider: 'Polkachu'
-      },
-      {
+      }, {
         address: 'https://provenance-grpc.highstakes.ch',
         provider: 'High Stakes 🇨🇭'
-      }
-    ]
+      }]
   },
   explorers: [
     {

@@ -8,6 +8,7 @@ import * as _solana from './solana';
 import * as _ton from './ton';
 import * as _tron from './tron';
 import * as _aaronetwork from './aaronetwork';
+import * as _aether from './aether';
 import * as _agoric from './agoric';
 import * as _aioz from './aioz';
 import * as _akash from './akash';
@@ -247,6 +248,7 @@ const chains: Chain[] = [
   _ton.chain,
   _tron.chain,
   _aaronetwork.chain,
+  _aether.chain,
   _agoric.chain,
   _aioz.chain,
   _akash.chain,

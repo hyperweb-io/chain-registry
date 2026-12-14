@@ -160,6 +160,15 @@ const info: Chain = {
       url: 'https://storage.crouton.digital/testnet/celestia/snapshots/celestia_latest.tar.lz4',
       type: 'pruned',
       compression: 'lz4'
+    }, {
+      url: 'https://snapshot.kynraze.com/testnet/celestia/celestia_latest.tar.lz4',
+      latest_url: 'https://snapshot.kynraze.com/testnet/celestia/celestia_latest.tar.lz4',
+      type: 'pruned',
+      db_backend: 'pebbledb',
+      frequency: 'every 30m',
+      compression: 'lz4',
+      checksum_available: true,
+      provider: 'Kynraze'
     }],
   explorers: [
     {

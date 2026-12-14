@@ -8,6 +8,7 @@ import * as _solana from './solana';
 import * as _ton from './ton';
 import * as _tron from './tron';
 import * as _aaronetwork from './aaronetwork';
+import * as _aether from './aether';
 import * as _agoric from './agoric';
 import * as _aioz from './aioz';
 import * as _akash from './akash';
@@ -247,6 +248,7 @@ const assets: AssetList[] = [
   _ton.assets,
   _tron.assets,
   _aaronetwork.assets,
+  _aether.assets,
   _agoric.assets,
   _aioz.assets,
   _akash.assets,

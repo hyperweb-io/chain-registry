@@ -3,6 +3,7 @@ export * as namada from './namada';
 export * as penumbra from './penumbra';
 export * as solana from './solana';
 export * as aaronetwork from './aaronetwork';
+export * as aether from './aether';
 export * as agoric from './agoric';
 export * as aioz from './aioz';
 export * as akash from './akash';

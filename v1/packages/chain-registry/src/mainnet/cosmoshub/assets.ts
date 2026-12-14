@@ -1634,8 +1634,8 @@ const info: AssetList = {
         }]
     },
     {
-      description: 'Hydro\'s liquid staked ATOM.',
-      extended_description: 'hATOM is a liquid staking token for ATOM on the Cosmos Hub, built by Hydro.',
+      description: 'Hydro\'s liquid staked ATOM',
+      extended_description: 'hATOM is a liquid staking token for ATOM on the Cosmos Hub, built by Hydro. Its ATOM is staked across a basket of validators, and staking rewards are compounded into its value.',
       denom_units: [{
           denom: 'factory/cosmos1uwn9dv2tqzw5kzqyvksjygukkguwdpqwyu5u0fn239jaeckczltq960spc/hatom',
           exponent: 0
@@ -1667,6 +1667,7 @@ const info: AssetList = {
             circle: true
           }
         }],
+      coingecko_id: 'hydro-staked-atom',
       socials: {
         website: 'https://hydro.markets/hatom',
         x: 'https://x.com/hydromarkets'
@@ -1705,6 +1706,42 @@ const info: AssetList = {
         }],
       socials: {
         website: 'https://redlion.dev'
+      }
+    },
+    {
+      description: 'ATOM staked on the Cosmos Hub, liquid and redeemable.',
+      extended_description: 'vATOM is a liquid staking token for ATOM on the Cosmos Hub, built by ATOM Renaissance. Staking rewards are compounded into the pool, increasing the amount of ATOM each vATOM can redeem for.',
+      denom_units: [{
+          denom: 'factory/cosmos1htlzknjhgrltv9aksleejstawsq6x64rq3075gjlhhz8qlmllv8qnx5lfv/uvatom',
+          exponent: 0
+        }, {
+          denom: 'vATOM',
+          exponent: 6
+        }],
+      type_asset: 'sdk.coin',
+      base: 'factory/cosmos1htlzknjhgrltv9aksleejstawsq6x64rq3075gjlhhz8qlmllv8qnx5lfv/uvatom',
+      name: 'Liquid Staked ATOM',
+      display: 'vATOM',
+      symbol: 'vATOM',
+      traces: [{
+          type: 'liquid-stake',
+          counterparty: {
+            chain_name: 'cosmoshub',
+            base_denom: 'uatom'
+          },
+          provider: 'ATOM Renaissance'
+        }],
+      logo_URIs: {
+        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/vatom.png',
+        svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/vatom.svg'
+      },
+      images: [{
+          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/vatom.png',
+          svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/vatom.svg'
+        }],
+      socials: {
+        website: 'https://v.atomup.cc',
+        x: 'https://x.com/ATOMRenaissance'
       }
     }
   ]
