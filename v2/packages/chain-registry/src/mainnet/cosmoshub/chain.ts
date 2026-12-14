@@ -29,34 +29,34 @@ const info: Chain = {
   },
   codebase: {
     gitRepo: 'https://github.com/cosmos/gaia',
-    recommendedVersion: 'v28.0.0',
-    compatibleVersions: ['v28.0.0'],
+    recommendedVersion: 'v29.2.1',
+    compatibleVersions: ['v29.2.0', 'v29.2.1'],
     consensus: {
       type: 'cometbft',
-      version: 'v0.38.23'
+      version: 'v0.38.27'
     },
     binaries: {
-      "darwin/amd64": 'https://github.com/cosmos/gaia/releases/download/v28.0.0/gaiad-v28.0.0-darwin-amd64',
-      "linux/amd64": 'https://github.com/cosmos/gaia/releases/download/v28.0.0/gaiad-v28.0.0-linux-amd64'
+      "darwin/amd64": 'https://github.com/cosmos/gaia/releases/download/v29.2.1/gaiad-v29.2.1-darwin-amd64',
+      "linux/amd64": 'https://github.com/cosmos/gaia/releases/download/v29.2.1/gaiad-v29.2.1-linux-amd64'
     },
     genesis: {
       genesisUrl: 'https://github.com/cosmos/mainnet/raw/master/genesis/genesis.cosmoshub-4.json.gz'
     },
     sdk: {
       type: 'cosmos',
-      version: 'v0.53.4',
-      tag: 'v0.53.4'
+      version: 'v0.53.9',
+      tag: 'v0.53.9'
     },
     ibc: {
       type: 'go',
       version: 'v10.7.0'
     },
     cosmwasm: {
-      version: 'v0.60.8',
+      version: 'v0.60.11',
       repo: 'https://github.com/CosmWasm/wasmd',
-      tag: 'v0.60.8'
+      tag: 'v0.60.11'
     },
-    tag: 'v28.0.0'
+    tag: 'v29.2.1'
   },
   logoURIs: {
     png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/cosmoshub/images/atom.png',

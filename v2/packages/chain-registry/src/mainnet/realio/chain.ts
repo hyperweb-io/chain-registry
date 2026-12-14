@@ -105,6 +105,10 @@ const info: Chain = {
       {
         address: 'https://realio-rpc.moonbridge.org',
         provider: 'Moonbridge'
+      },
+      {
+        address: 'https://realio-rpc.kynraze.com',
+        provider: 'Kynraze'
       }
     ],
     rest: [
@@ -151,6 +155,10 @@ const info: Chain = {
       {
         address: 'https://realio-api.moonbridge.org',
         provider: 'Moonbridge'
+      },
+      {
+        address: 'https://realio-api.kynraze.com',
+        provider: 'Kynraze'
       }
     ],
     grpc: [
@@ -185,6 +193,10 @@ const info: Chain = {
       {
         address: 'realio-grpc.noders.services:22090',
         provider: '[NODERS]TEAM'
+      },
+      {
+        address: 'realio-grpc.kynraze.com:443',
+        provider: 'Kynraze'
       }
     ],
     evmHttpJsonrpc: [
@@ -207,6 +219,10 @@ const info: Chain = {
       {
         address: 'https://realio_rio_mainnet_evm.chain.whenmoonwhenlambo.money',
         provider: '🚀 WHEN MOON 🌕 WHEN LAMBO 🔥'
+      },
+      {
+        address: 'https://realio-json-rpc.kynraze.com',
+        provider: 'Kynraze'
       }
     ]
   },
@@ -265,6 +281,16 @@ const info: Chain = {
   ],
   images: [{
       png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/realio/images/rio.png'
+    }],
+  snapshots: [{
+      url: 'https://snapshot.kynraze.com/realio/realio_latest.tar.lz4',
+      latestUrl: 'https://snapshot.kynraze.com/realio/realio_latest.tar.lz4',
+      type: 'pruned',
+      dbBackend: 'goleveldb',
+      frequency: 'every 30m',
+      compression: 'lz4',
+      checksumAvailable: true,
+      provider: 'Kynraze'
     }]
 };
 export default info;

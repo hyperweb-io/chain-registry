@@ -184,6 +184,15 @@ const info: Chain = {
       compression: 'lz4',
       checksumAvailable: false,
       provider: 'Polkachu'
+    }, {
+      url: 'https://snapshot.kynraze.com/mantrachain/mantrachain_latest.tar.lz4',
+      latestUrl: 'https://snapshot.kynraze.com/mantrachain/mantrachain_latest.tar.lz4',
+      type: 'pruned',
+      dbBackend: 'goleveldb',
+      frequency: 'every 30m',
+      compression: 'lz4',
+      checksumAvailable: true,
+      provider: 'Kynraze'
     }]
 };
 export default info;

@@ -110,6 +110,10 @@ const info: Chain = {
       {
         address: 'https://orai-rpc.polkachu.com:443',
         provider: 'Polkachu'
+      },
+      {
+        address: 'https://oraichain-rpc.kynraze.com',
+        provider: 'Kynraze'
       }
     ],
     rest: [
@@ -152,6 +156,10 @@ const info: Chain = {
       {
         address: 'https://orai-api.polkachu.com',
         provider: 'Polkachu'
+      },
+      {
+        address: 'https://oraichain-api.kynraze.com',
+        provider: 'Kynraze'
       }
     ],
     grpc: [
@@ -194,6 +202,10 @@ const info: Chain = {
       {
         address: 'orai-grpc.polkachu.com:23390',
         provider: 'Polkachu'
+      },
+      {
+        address: 'oraichain-grpc.kynraze.com:443',
+        provider: 'Kynraze'
       }
     ]
   },
@@ -265,6 +277,15 @@ const info: Chain = {
       compression: 'lz4',
       checksumAvailable: false,
       provider: 'Polkachu'
+    }, {
+      url: 'https://snapshot.kynraze.com/oraichain/oraichain_latest.tar.zst',
+      latestUrl: 'https://snapshot.kynraze.com/oraichain/oraichain_latest.tar.zst',
+      type: 'pruned',
+      dbBackend: 'goleveldb',
+      frequency: 'every 30m',
+      compression: 'zstd',
+      checksumAvailable: true,
+      provider: 'Kynraze'
     }]
 };
 export default info;

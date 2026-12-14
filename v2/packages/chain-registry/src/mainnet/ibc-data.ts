@@ -5,6 +5,7 @@ import * as _namada from './namada';
 import * as _penumbra from './penumbra';
 import * as _solana from './solana';
 import * as _aaronetwork from './aaronetwork';
+import * as _aether from './aether';
 import * as _agoric from './agoric';
 import * as _aioz from './aioz';
 import * as _akash from './akash';
@@ -179,6 +180,7 @@ const ibcData: IBCData[] = [
   ..._penumbra.ibcData,
   ..._solana.ibcData,
   ..._aaronetwork.ibcData,
+  ..._aether.ibcData,
   ..._agoric.ibcData,
   ..._aioz.ibcData,
   ..._akash.ibcData,

@@ -1478,6 +1478,37 @@ const info: AssetList = {
         }]
     },
     {
+      description: 'xCAPA is liquid staked CAPA. The xCAPA hub stakes CAPA in Solid governance and compounds its rewards.',
+      denomUnits: [{
+          denom: 'factory/terra1em2n05k385nj7zmjey0vq0gpxzntz9l5z4mnhjqvg32yak07q8rqqyjrhc/xCAPA',
+          exponent: 0
+        }, {
+          denom: 'xCAPA',
+          exponent: 6
+        }],
+      typeAsset: 'sdk.coin',
+      base: 'factory/terra1em2n05k385nj7zmjey0vq0gpxzntz9l5z4mnhjqvg32yak07q8rqqyjrhc/xCAPA',
+      name: 'Solid Liquid Staked CAPA',
+      display: 'xCAPA',
+      symbol: 'xCAPA',
+      traces: [{
+          type: 'liquid-stake',
+          counterparty: {
+            chainName: 'terra2',
+            baseDenom: 'cw20:terra1t4p3u8khpd7f8qzurwyafxt648dya6mp6vur3vaapswt6m24gkuqrfdhar'
+          },
+          provider: 'Solid Protocol'
+        }],
+      logoURIs: {
+        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/terra2/images/xcapa.png',
+        svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/terra2/images/xcapa.svg'
+      },
+      images: [{
+          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/terra2/images/xcapa.png',
+          svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/terra2/images/xcapa.svg'
+        }]
+    },
+    {
       description: 'PAX Gold bridged via Eureka on Cosmos Hub and relayed to Terra (phoenix-1) over IBC.',
       denomUnits: [{
           denom: 'ibc/0EF5630576C66968EF0787868CF09FD866FAD131BC148D24A148358A85F0EB62',

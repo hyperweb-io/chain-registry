@@ -8,6 +8,11 @@ const info: Chain = {
   status: 'live',
   networkType: 'mainnet',
   website: 'https://tat-coin.duckdns.org',
+  explorers: [{
+      kind: 'TatCoin Explorer',
+      url: 'https://tat-coin.duckdns.org/explorer',
+      txPage: 'https://tat-coin.duckdns.org/explorer?tx={txHash}'
+    }],
   bech32Prefix: 'tat',
   daemonName: 'tatcoind',
   nodeHome: '$HOME/.tatcoin',

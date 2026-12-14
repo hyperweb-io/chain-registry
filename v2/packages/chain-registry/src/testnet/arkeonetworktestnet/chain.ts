@@ -32,10 +32,6 @@ const info: Chain = {
         provider: 'NODEJUMPER'
       },
       {
-        address: 'https://test-arkeo-rpc.kynraze.com',
-        provider: 'kynraze'
-      },
-      {
         address: 'https://testnet-arkeo-rpc.lavenderfive.com',
         provider: 'lavenderfive'
       },
@@ -52,10 +48,6 @@ const info: Chain = {
       {
         address: 'https://arkeonetwork-testnet.nodejumper.io:1317',
         provider: 'NODEJUMPER'
-      },
-      {
-        address: 'https://test-arkeo-api.kynraze.com',
-        provider: 'kynraze'
       },
       {
         address: 'https://testnet-arkeo-api.lavenderfive.com',

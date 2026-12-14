@@ -287,17 +287,30 @@ const info: Chain = {
       png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/cheqd/images/cheq.png',
       svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/cheqd/images/cheq.svg'
     }],
-  snapshots: [{
+  snapshots: [
+    {
       url: 'https://polkachu.com/tendermint_snapshots/cheqd',
       type: 'pruned',
       compression: 'lz4',
       checksumAvailable: false,
       provider: 'Polkachu'
-    }, {
+    },
+    {
       provider: 'Crouton Digital',
       url: 'https://storage.crouton.digital/mainnet/cheqd/snapshots/cheqd_latest.tar.lz4',
       type: 'pruned',
       compression: 'lz4'
-    }]
+    },
+    {
+      url: 'https://snapshot.kynraze.com/cheqd/cheqd_latest.tar.lz4',
+      latestUrl: 'https://snapshot.kynraze.com/cheqd/cheqd_latest.tar.lz4',
+      type: 'pruned',
+      dbBackend: 'goleveldb',
+      frequency: 'every 30m',
+      compression: 'lz4',
+      checksumAvailable: true,
+      provider: 'Kynraze'
+    }
+  ]
 };
 export default info;

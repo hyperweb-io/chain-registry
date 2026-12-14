@@ -109,7 +109,7 @@ export interface Chain {
   };
   daemonName?: string;
   nodeHome?: string;
-  keyAlgos?: ("secp256k1" | "ethsecp256k1" | "ed25519" | "sr25519" | "bn254")[];
+  keyAlgos?: ("secp256k1" | "ethsecp256k1" | "ed25519" | "sr25519" | "bn254" | "mldsa44")[];
   slip44?: number;
   alternativeSlip44s?: number[];
   fees?: {

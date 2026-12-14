@@ -61,6 +61,12 @@ const info: Chain = {
   },
   explorers: [
     {
+      kind: 'Mintscan',
+      url: 'https://mintscan.io/iris/',
+      txPage: 'https://mintscan.io/iris/tx/${txHash}',
+      accountPage: 'https://mintscan.io/iris/address/${accountAddress}'
+    },
+    {
       kind: 'IRIScan',
       url: 'https://irisscan.io/',
       txPage: 'https://irisscan.io/#/txs/${txHash}',
@@ -94,11 +100,6 @@ const info: Chain = {
       url: 'https://atomscan.com/iris-network',
       txPage: 'https://atomscan.com/iris-network/transactions/${txHash}',
       accountPage: 'https://atomscan.com/iris-network/accounts/${accountAddress}'
-    },
-    {
-      kind: 'ping.pub',
-      url: 'https://ping.pub/iris',
-      txPage: 'https://ping.pub/iris/tx/${txHash}'
     }
   ],
   images: [{

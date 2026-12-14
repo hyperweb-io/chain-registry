@@ -154,10 +154,6 @@ const info: Chain = {
         provider: 'ruangnode'
       },
       {
-        address: 'https://atomone-rpc.kynraze.com:443',
-        provider: 'kynraze'
-      },
-      {
         address: 'https://atomone-rpc.stakerhouse.com',
         provider: 'StakerHouse'
       },
@@ -196,6 +192,14 @@ const info: Chain = {
       {
         address: 'https://atomone-mainnet-rpc.crouton.digital',
         provider: 'Crouton Digital'
+      },
+      {
+        address: 'https://atomone-mainnet-rpc.hazennetworksolutions.com',
+        provider: 'Hazen Network Solutions'
+      },
+      {
+        address: 'https://atomone-rpc.kynraze.com',
+        provider: 'Kynraze'
       }
     ],
     rest: [
@@ -288,10 +292,6 @@ const info: Chain = {
         provider: 'ruangnode'
       },
       {
-        address: 'https://atomone-api.kynraze.com:443',
-        provider: 'kynraze'
-      },
-      {
         address: 'https://atomone-rest.stakerhouse.com',
         provider: 'StakerHouse'
       },
@@ -330,6 +330,14 @@ const info: Chain = {
       {
         address: 'https://atomone-mainnet-api.crouton.digital',
         provider: 'Crouton Digital'
+      },
+      {
+        address: 'https://atomone-mainnet-api.hazennetworksolutions.com',
+        provider: 'Hazen Network Solutions'
+      },
+      {
+        address: 'https://atomone-api.kynraze.com',
+        provider: 'Kynraze'
       }
     ],
     grpc: [
@@ -394,10 +402,6 @@ const info: Chain = {
         provider: 'ruangnode'
       },
       {
-        address: 'atomone-grpc.kynraze.com:77',
-        provider: 'kynraze'
-      },
-      {
         address: 'mainnet-atomone.konsortech.xyz:12090',
         provider: 'KonsorTech'
       },
@@ -424,8 +428,20 @@ const info: Chain = {
       {
         address: 'grpc.atomone.indonode.net:443',
         provider: 'Indonode'
+      },
+      {
+        address: 'atomone-mainnet-grpc.hazennetworksolutions.com:443',
+        provider: 'Hazen Network Solutions'
+      },
+      {
+        address: 'atomone-grpc.kynraze.com:443',
+        provider: 'Kynraze'
       }
-    ]
+    ],
+    wss: [{
+        address: 'wss://atomone-mainnet-rpc.hazennetworksolutions.com/websocket',
+        provider: 'Hazen Network Solutions'
+      }]
   },
   explorers: [
     {
@@ -562,23 +578,55 @@ const info: Chain = {
       url: 'https://explorer.crouton.digital/mainnets/atomone/overview',
       txPage: 'https://explorer.crouton.digital/mainnets/atomone/transactions/${txHash}',
       accountPage: 'https://explorer.crouton.digital/mainnets/atomone/account/${accountAddress}'
+    },
+    {
+      kind: 'Hazen Explorer',
+      url: 'https://explorer.hazennetworksolutions.com/atomone-mainnet/',
+      txPage: 'https://explorer.hazennetworksolutions.com/atomone-mainnet/tx/?hash=${txHash}',
+      accountPage: 'https://explorer.hazennetworksolutions.com/atomone-mainnet/account/?address=${accountAddress}',
+      validatorPage: 'https://explorer.hazennetworksolutions.com/atomone-mainnet/validator/?address=${validatorAddress}',
+      proposalPage: 'https://explorer.hazennetworksolutions.com/atomone-mainnet/proposal/?id=${proposalId}',
+      blockPage: 'https://explorer.hazennetworksolutions.com/atomone-mainnet/block/?height=${blockHeight}'
     }
   ],
   images: [{
       png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/atomone/images/atomone.png',
       svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/atomone/images/atomone.svg'
     }],
-  snapshots: [{
+  snapshots: [
+    {
       url: 'https://kleomedes.cloud/chains/atomone',
       latestUrl: 'https://api.kleomedes.network/api/v2/snapshots/atomone/latest',
       type: 'pruned',
       compression: 'zstd',
       provider: 'Kleomedes'
-    }, {
+    },
+    {
       provider: 'Crouton Digital',
       url: 'https://storage.crouton.digital/mainnet/atomone/snapshots/atomone_latest.tar.lz4',
       type: 'pruned',
       compression: 'lz4'
-    }]
+    },
+    {
+      provider: 'Hazen Network Solutions',
+      url: 'https://server-3.hazennetworksolutions.com/atomone-mainnet/',
+      latestUrl: 'https://server-3.hazennetworksolutions.com/atomone-mainnet/atomone-1_latest.tar.zst',
+      type: 'pruned',
+      dbBackend: 'goleveldb',
+      frequency: 'daily',
+      compression: 'zstd',
+      checksumAvailable: true
+    },
+    {
+      url: 'https://snapshot.kynraze.com/atomone/atomone_latest.tar.lz4',
+      latestUrl: 'https://snapshot.kynraze.com/atomone/atomone_latest.tar.lz4',
+      type: 'pruned',
+      dbBackend: 'goleveldb',
+      frequency: 'every 30m',
+      compression: 'lz4',
+      checksumAvailable: true,
+      provider: 'Kynraze'
+    }
+  ]
 };
 export default info;
