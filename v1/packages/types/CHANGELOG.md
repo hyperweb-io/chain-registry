@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.50.451](https://github.com/hyperweb-io/chain-registry/compare/@chain-registry/types@0.50.450...@chain-registry/types@0.50.451) (2026-12-14)
+
+**Note:** Version bump only for package @chain-registry/types
+
 ## [0.50.450](https://github.com/hyperweb-io/chain-registry/compare/@chain-registry/types@0.50.449...@chain-registry/types@0.50.450) (2026-11-26)
 
 **Note:** Version bump only for package @chain-registry/types
