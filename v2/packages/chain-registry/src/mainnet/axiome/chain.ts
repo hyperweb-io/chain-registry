@@ -7,7 +7,8 @@ const info: Chain = {
   website: 'https://axiome.pro/',
   prettyName: 'Axiome',
   chainType: 'cosmos',
-  chainId: 'axiome-1',
+  chainId: 'axiome-3',
+  preForkChainName: 'axiome1',
   bech32Prefix: 'axm',
   daemonName: 'axmd',
   nodeHome: '$HOME/.axmd',
@@ -16,26 +17,26 @@ const info: Chain = {
   fees: {
     feeTokens: [{
         denom: 'uaxm',
-        fixedMinGasPrice: 1,
-        lowGasPrice: 1,
+        fixedMinGasPrice: 1.5,
+        lowGasPrice: 1.5,
         averageGasPrice: 1.65,
         highGasPrice: 7.4
       }]
   },
   codebase: {
     gitRepo: 'https://github.com/axiome-pro/axm-node',
-    recommendedVersion: 'v2.2.1',
-    compatibleVersions: ['v2.2.1'],
+    recommendedVersion: 'v2.3.0',
+    compatibleVersions: ['v2.3.0'],
     consensus: {
       type: 'cometbft',
-      version: 'v0.38.5'
+      version: 'v0.38.27'
     },
     sdk: {
       type: 'cosmos',
-      version: 'v0.50.3'
+      version: 'v0.53.9'
     },
     cosmwasm: {
-      version: 'v0.50.0',
+      version: 'v0.60.11',
       enabled: true
     }
   },

@@ -11,12 +11,12 @@ const info: Chain = {
   bech32Prefix: 'uptick',
   daemonName: 'uptickd',
   nodeHome: '$HOME/.uptickd',
-  keyAlgos: ['secp256k1'],
+  keyAlgos: ['ethsecp256k1'],
   slip44: 60,
   fees: {
     feeTokens: [{
         denom: 'auptick',
-        fixedMinGasPrice: 13000000000,
+        fixedMinGasPrice: 10000000000,
         lowGasPrice: 13000000000,
         averageGasPrice: 16000000000,
         highGasPrice: 20000000000
@@ -29,30 +29,30 @@ const info: Chain = {
   },
   codebase: {
     gitRepo: 'https://github.com/UptickNetwork/uptick',
-    recommendedVersion: 'v0.3.0',
-    compatibleVersions: ['v0.3.0'],
+    recommendedVersion: 'v0.5.0',
+    compatibleVersions: ['v0.5.0'],
     binaries: {
-      "linux/amd64": 'https://raw.githubusercontent.com/UptickNetwork/uptick-mainnet/main/uptick_117-1/lib/uptickd-linux-amd64-v0.3.0.tar.gz?checksum=ceedede0f5016906fadc688cc69fb5c378832c661decba199bcb2a66507d0f76',
-      "linux/arm64": 'https://raw.githubusercontent.com/UptickNetwork/uptick-mainnet/main/uptick_117-1/lib/uptickd-linux-arm64-v0.3.0.tar.gz?checksum=b11fae7b3633a4a050d8e8b3d4f12e54efdb29755d206e70b48e158f582cf0aa'
+      "linux/amd64": 'https://github.com/UptickNetwork/uptick/releases/download/v0.5.0/uptick_0.5.0_linux_amd64.tar.gz?checksum=9b457946465290f2918303895129eb5455e7ee9c161e41395aec9dc6377686d4',
+      "linux/arm64": 'https://github.com/UptickNetwork/uptick/releases/download/v0.5.0/uptick_0.5.0_linux_arm64.tar.gz?checksum=d5a4186760031f1d2609b3cee17cf14d5ef99224a8c2f8984505d79c771cc853'
     },
     consensus: {
       type: 'cometbft',
-      version: 'v0.38.17'
+      version: 'v0.38.25'
     },
     genesis: {
       genesisUrl: 'https://raw.githubusercontent.com/UptickNetwork/uptick-mainnet/refs/heads/main/uptick_117-1/genesis.json'
     },
     sdk: {
       type: 'cosmos',
-      version: 'v0.50.11'
+      version: 'v0.53.8'
     },
     cosmwasm: {
-      version: 'v0.53.3',
+      version: 'v0.61.14',
       enabled: true
     },
     ibc: {
       type: 'go',
-      version: 'v8.7.0'
+      version: 'v10.5.0'
     }
   },
   logoURIs: {
@@ -62,12 +62,12 @@ const info: Chain = {
   apis: {
     rpc: [
       {
-        address: 'https://rpc.uptick.nodestake.org',
-        provider: 'NodeStake'
+        address: 'https://rpc.uptick.network',
+        provider: 'Uptick'
       },
       {
-        address: 'http://uptick.rpc.m.stavr.tech:3157',
-        provider: '🔥STAVR🔥'
+        address: 'https://rpc.uptick.nodestake.org',
+        provider: 'NodeStake'
       },
       {
         address: 'https://m-uptick.rpc.utsa.tech',
@@ -86,10 +86,6 @@ const info: Chain = {
         provider: 'StakerHouse'
       },
       {
-        address: 'https://rpc-uptick.sr20de.xyz',
-        provider: 'Sr20de'
-      },
-      {
         address: 'https://uptick-rpc.noders.services',
         provider: '[NODERS]TEAM'
       },
@@ -99,6 +95,10 @@ const info: Chain = {
       }
     ],
     rest: [
+      {
+        address: 'https://rest.uptick.network',
+        provider: 'Uptick'
+      },
       {
         address: 'https://api.uptick.nodestake.org',
         provider: 'NodeStake'
@@ -124,10 +124,6 @@ const info: Chain = {
         provider: 'StakerHouse'
       },
       {
-        address: 'https://api-uptick.sr20de.xyz',
-        provider: 'Sr20de'
-      },
-      {
         address: 'https://uptick-api.noders.services',
         provider: '[NODERS]TEAM'
       },
@@ -138,16 +134,12 @@ const info: Chain = {
     ],
     grpc: [
       {
+        address: 'grpc.uptick.network:443',
+        provider: 'Uptick'
+      },
+      {
         address: 'https://grpc.uptick.nodestake.org',
         provider: 'NodeStake'
-      },
-      {
-        address: 'uptick.grpc.nodersteam.com:9211',
-        provider: '[NODERS]TEAM'
-      },
-      {
-        address: 'uptick.grpc.m.stavr.tech:1901',
-        provider: '🔥STAVR🔥'
       },
       {
         address: 'uptick-mainnet-grpc.itrocket.net:443',
@@ -162,11 +154,7 @@ const info: Chain = {
         provider: 'StakerHouse'
       },
       {
-        address: 'https://grpc-uptick.sr20de.xyz',
-        provider: 'Sr20de'
-      },
-      {
-        address: 'uptick-grpc.noders.services:24090',
+        address: 'uptick-grpc.noders.services:443',
         provider: '[NODERS]TEAM'
       },
       {
@@ -176,20 +164,16 @@ const info: Chain = {
     ],
     evmHttpJsonrpc: [
       {
+        address: 'https://json-rpc.uptick.network',
+        provider: 'Uptick'
+      },
+      {
         address: 'https://jsonrpc.uptick.nodestake.org',
         provider: 'NodeStake'
       },
       {
         address: 'https://uptick.jsonrpc.liveraven.net',
         provider: 'LiveRaveN'
-      },
-      {
-        address: 'https://evm-uptick.sr20de.xyz',
-        provider: 'Sr20de'
-      },
-      {
-        address: 'https://uptick-jsonrpc.noders.services',
-        provider: '[NODERS]TEAM'
       }
     ]
   },

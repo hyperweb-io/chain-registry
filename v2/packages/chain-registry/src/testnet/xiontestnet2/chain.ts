@@ -4,7 +4,7 @@ const info: Chain = {
   chainName: 'xiontestnet2',
   chainType: 'cosmos',
   chainId: 'xion-testnet-2',
-  prettyName: 'Xion Testnet',
+  prettyName: 'Verona Testnet',
   website: 'https://xion.burnt.com',
   status: 'live',
   networkType: 'testnet',
@@ -28,6 +28,12 @@ const info: Chain = {
         lowGasPrice: 0.001,
         averageGasPrice: 0.001,
         highGasPrice: 0.01
+      }, {
+        denom: 'factory/xion17grq736740r70awldugfs3mls3stu9haewctv2/verusd',
+        fixedMinGasPrice: 0.005,
+        lowGasPrice: 0.005,
+        averageGasPrice: 0.005,
+        highGasPrice: 0.01
       }]
   },
   staking: {
@@ -37,38 +43,44 @@ const info: Chain = {
   },
   codebase: {
     gitRepo: 'https://github.com/burnt-labs/xion',
-    tag: 'v20.0.0',
-    recommendedVersion: 'v20.0.0',
+    tag: 'v35.0.0-rc6',
+    recommendedVersion: 'v35.0.0-rc6',
     language: {
       type: 'go',
-      version: 'v1.23'
+      version: 'v1.26.12'
     },
     binaries: {
-      "darwin/amd64": 'https://github.com/burnt-labs/xion/releases/download/v20.0.0/xiond_20.0.0_darwin_amd64.tar.gz?checksum=sha256:7476525f27194809a45e920bc6f7e934e64fdc58ab29007fe1f502c6cfc10265',
-      "darwin/arm64": 'https://github.com/burnt-labs/xion/releases/download/v20.0.0/xiond_20.0.0_darwin_arm64.tar.gz?checksum=sha256:75ed3db62375fe0acddf72f72c2a9f7d4a70ddba2d4480bc08032caccd09a8eb',
-      "linux/amd64": 'https://github.com/burnt-labs/xion/releases/download/v20.0.0/xiond_20.0.0_linux_amd64.tar.gz?checksum=sha256:a7a63a81e6a8095aa532e58f79b98164a7fbdffd0d0f6c98250880dc1c061a0b',
-      "linux/arm64": 'https://github.com/burnt-labs/xion/releases/download/v20.0.0/xiond_20.0.0_linux_arm64.tar.gz?checksum=sha256:4c452a48078687b45b95710ccbe506b0e4cb186329b0bac243d3721a624a1001'
+      "darwin/amd64": 'https://github.com/burnt-labs/xion/releases/download/v35.0.0-rc6/xiond_35.0.0-rc6_darwin_amd64.tar.gz?checksum=sha256:caeee10ca6268b31d325188523d3bb481db2377665665eef0c2d5eea9d2666e1',
+      "darwin/arm64": 'https://github.com/burnt-labs/xion/releases/download/v35.0.0-rc6/xiond_35.0.0-rc6_darwin_arm64.tar.gz?checksum=sha256:27bda8156b265dc5bef5c89109838355454c757015d332df023da33510f7bafb',
+      "linux/amd64": 'https://github.com/burnt-labs/xion/releases/download/v35.0.0-rc6/xiond_35.0.0-rc6_linux_amd64.tar.gz?checksum=sha256:6554eab650452a852e51805f350c02b8263e0ff57f08076cf334ae4059614347',
+      "linux/arm64": 'https://github.com/burnt-labs/xion/releases/download/v35.0.0-rc6/xiond_35.0.0-rc6_linux_arm64.tar.gz?checksum=sha256:6fc0138226b62d0fab996140c87a9c3bbc987f21abb6bd53d7897cec967ad047'
     },
     sdk: {
       type: 'cosmos',
-      version: 'v0.53.3'
+      version: 'v0.55.2',
+      repo: 'https://github.com/burnt-labs/cosmos-sdk',
+      tag: 'v0.55.2-xion.2'
     },
     consensus: {
       type: 'cometbft',
-      version: 'v0.38.17'
+      version: 'v0.40.1'
     },
     cosmwasm: {
-      version: 'v0.54.0',
+      version: 'v0.70.6',
+      repo: 'https://github.com/burnt-labs/wasmd',
+      tag: 'v0.70.6-xion.1',
       enabled: true
     },
     ibc: {
       type: 'go',
-      version: 'v8.7.0'
+      version: 'v11',
+      repo: 'https://github.com/cosmos/ibc-go',
+      tag: 'v11.0.0-20261019144822-2757a8778d05'
     },
     genesis: {
       genesisUrl: 'https://raw.githubusercontent.com/burnt-labs/xion-testnet-2/main/config/genesis.json'
     },
-    compatibleVersions: ['v20.0.0']
+    compatibleVersions: ['v35.0.0-rc5', 'v35.0.0-rc6']
   },
   apis: {
     rpc: [
@@ -152,13 +164,16 @@ const info: Chain = {
     }
   ],
   images: [{
-      png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/burnt.png'
+      png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verona-main.png',
+      svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verona-main.svg'
     }],
   logoURIs: {
-    png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/burnt.png'
+    png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verona-main.png',
+    svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verona-main.svg'
   },
-  description: 'XION is the first walletless L1 blockchain purpose built for consumer adoption through chain abstraction.',
+  description: 'Verona is the intelligence layer for AI.',
   keywords: [
+    'verona',
     'xion',
     'burnt',
     'testnet'

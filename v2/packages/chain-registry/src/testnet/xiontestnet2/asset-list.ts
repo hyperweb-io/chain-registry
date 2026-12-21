@@ -4,7 +4,8 @@ const info: AssetList = {
   chainName: 'xiontestnet2',
   assets: [
     {
-      description: 'The native staking token of the Xion network.',
+      description: 'Verona is the intelligence layer for AI.',
+      extendedDescription: 'Verona is the intelligence layer for AI. It makes user-verified data portable, private, and programmable, so agents can transact on information the user actually owns.',
       denomUnits: [{
           denom: 'uxion',
           exponent: 0,
@@ -12,27 +13,69 @@ const info: AssetList = {
         }, {
           denom: 'XION',
           exponent: 6,
-          aliases: ['xion']
+          aliases: ['xion', 'VERONA']
         }],
       base: 'uxion',
-      display: 'XION',
-      name: 'xion',
-      symbol: 'XION',
+      display: 'VERONA',
+      name: 'Verona',
+      symbol: 'VERONA',
       logoURIs: {
-        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/burnt-round.png'
+        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verona-main.png',
+        svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verona-main.svg'
       },
       images: [{
-          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/burnt-round.png'
+          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verona-main.png',
+          svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verona-main.svg'
         }],
       socials: {
         discord: 'https://discord.com/invite/burnt',
         github: 'https://github.com/burnt-labs',
         telegram: 'https://t.me/xion_announcements',
-        website: 'https://xion.burnt.com',
+        website: 'https://verona.dev',
         x: 'https://x.com/burnt_xion'
       },
       typeAsset: 'sdk.coin',
       coingeckoId: 'xion-2'
+    },
+    {
+      description: 'Verona USD (verUSD), a U.S. dollar stablecoin issued via Brale.',
+      denomUnits: [{
+          denom: 'factory/xion17grq736740r70awldugfs3mls3stu9haewctv2/verusd',
+          exponent: 0,
+          aliases: ['uverusd']
+        }, {
+          denom: 'verUSD',
+          exponent: 6
+        }],
+      typeAsset: 'sdk.coin',
+      base: 'factory/xion17grq736740r70awldugfs3mls3stu9haewctv2/verusd',
+      name: 'Verona USD',
+      display: 'verUSD',
+      symbol: 'verUSD',
+      traces: [{
+          type: 'test-mintage',
+          counterparty: {
+            chainName: 'xion',
+            baseDenom: 'factory/xion17grq736740r70awldugfs3mls3stu9haewctv2/verusd'
+          },
+          provider: 'Brale'
+        }],
+      logoURIs: {
+        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verusd.png',
+        svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verusd.svg'
+      },
+      images: [{
+          imageSync: {
+            chainName: 'xion',
+            baseDenom: 'factory/xion17grq736740r70awldugfs3mls3stu9haewctv2/verusd'
+          },
+          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verusd.png',
+          svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verusd.svg',
+          theme: {
+            circle: true
+          }
+        }],
+      keywords: ['stablecoin']
     },
     {
       denomUnits: [{

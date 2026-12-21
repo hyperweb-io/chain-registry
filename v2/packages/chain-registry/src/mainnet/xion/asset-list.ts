@@ -38,6 +38,34 @@ const info: AssetList = {
       }
     },
     {
+      description: 'Verona USD (verUSD), a U.S. dollar stablecoin issued via Brale.',
+      denomUnits: [{
+          denom: 'factory/xion17grq736740r70awldugfs3mls3stu9haewctv2/verusd',
+          exponent: 0,
+          aliases: ['uverusd']
+        }, {
+          denom: 'verUSD',
+          exponent: 6
+        }],
+      typeAsset: 'sdk.coin',
+      base: 'factory/xion17grq736740r70awldugfs3mls3stu9haewctv2/verusd',
+      name: 'Verona USD',
+      display: 'verUSD',
+      symbol: 'verUSD',
+      logoURIs: {
+        png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verusd.png',
+        svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verusd.svg'
+      },
+      images: [{
+          png: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verusd.png',
+          svg: 'https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verusd.svg',
+          theme: {
+            circle: true
+          }
+        }],
+      keywords: ['stablecoin']
+    },
+    {
       description: 'Osmosis from Osmosis Chain',
       denomUnits: [{
           denom: 'ibc/0471F1C4E7AFD3F07702BEF6DC365268D64570F7C1FDC98EA6098DD6DE59817B',

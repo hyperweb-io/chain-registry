@@ -23,7 +23,30 @@ const info: IBCData[] = [{
           portId: 'transfer'
         },
         ordering: 'unordered',
-        version: 'ics20-1'
+        version: 'ics20-1',
+        tags: {
+          preferred: false,
+          status: 'INACTIVE'
+        }
+      }, {
+        chain1: {
+          channelId: 'channel-1945',
+          portId: 'transfer',
+          clientId: '07-tendermint-1524',
+          connectionId: 'connection-1318'
+        },
+        chain2: {
+          channelId: 'channel-7',
+          portId: 'transfer',
+          clientId: '07-tendermint-30',
+          connectionId: 'connection-15'
+        },
+        ordering: 'unordered',
+        version: 'ics20-1',
+        tags: {
+          preferred: true,
+          status: 'ACTIVE'
+        }
       }]
   }, {
     $schema: '../ibc_data.schema.json',

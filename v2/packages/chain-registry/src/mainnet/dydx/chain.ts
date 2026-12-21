@@ -35,17 +35,17 @@ const info: Chain = {
   },
   codebase: {
     gitRepo: 'https://github.com/dydxprotocol/v4-chain/',
-    recommendedVersion: 'protocol/v9.9.0',
-    compatibleVersions: ['protocol/v9.9.0'],
+    recommendedVersion: 'protocol/v9.10.0',
+    compatibleVersions: ['protocol/v9.10.0'],
     binaries: {
-      "linux/amd64": 'https://github.com/dydxprotocol/v4-chain/releases/download/protocol%2Fv9.9.0/dydxprotocold-v9.9.0-linux-amd64.tar.gz',
-      "linux/arm64": 'https://github.com/dydxprotocol/v4-chain/releases/download/protocol%2Fv9.9.0/dydxprotocold-v9.9.0-linux-arm64.tar.gz'
+      "linux/amd64": 'https://github.com/dydxprotocol/v4-chain/releases/download/protocol%2Fv9.10.0/dydxprotocold-v9.10.0-linux-amd64.tar.gz',
+      "linux/arm64": 'https://github.com/dydxprotocol/v4-chain/releases/download/protocol%2Fv9.10.0/dydxprotocold-v9.10.0-linux-arm64.tar.gz'
     },
     consensus: {
       type: 'cometbft',
       version: 'v0.38.15',
       repo: 'https://github.com/dydxprotocol/cometbft',
-      tag: 'v0.38.6-0.20261029164742-00f56e561ffd'
+      tag: 'v0.38.6-0.20261207171257-05b15cb3529c'
     },
     genesis: {
       genesisUrl: 'https://raw.githubusercontent.com/dydxopsdao/networks/main/dydx-mainnet-1/genesis.json'
@@ -54,7 +54,7 @@ const info: Chain = {
       type: 'cosmos',
       repo: 'https://github.com/dydxprotocol/cosmos-sdk',
       version: 'v0.50.11',
-      tag: 'v0.50.6-0.20261028165009-dbf5fc6a5b03'
+      tag: 'v0.50.6-0.20261207154647-0977fc4ea08c'
     },
     ibc: {
       type: 'go',

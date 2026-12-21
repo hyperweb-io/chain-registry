@@ -60,6 +60,7 @@ import * as _iopntestnet from './iopntestnet';
 import * as _jackaltestnet from './jackaltestnet';
 import * as _jackaltestnet2 from './jackaltestnet2';
 import * as _junotestnet from './junotestnet';
+import * as _kaptratestnet from './kaptratestnet';
 import * as _kichaintestnet from './kichaintestnet';
 import * as _kiiorotestnet from './kiiorotestnet';
 import * as _kimanetworktestnet from './kimanetworktestnet';
@@ -91,6 +92,7 @@ import * as _nomictestnet from './nomictestnet';
 import * as _nvnmchaintestnet from './nvnmchaintestnet';
 import * as _nyxtestnet from './nyxtestnet';
 import * as _okp4testnet from './okp4testnet';
+import * as _origintestnet from './origintestnet';
 import * as _osmosistestnet from './osmosistestnet';
 import * as _ozonetestnet from './ozonetestnet';
 import * as _pelltestnet from './pelltestnet';
@@ -214,6 +216,7 @@ const chains: Chain[] = [
   _jackaltestnet.chain,
   _jackaltestnet2.chain,
   _junotestnet.chain,
+  _kaptratestnet.chain,
   _kichaintestnet.chain,
   _kiiorotestnet.chain,
   _kimanetworktestnet.chain,
@@ -245,6 +248,7 @@ const chains: Chain[] = [
   _nvnmchaintestnet.chain,
   _nyxtestnet.chain,
   _okp4testnet.chain,
+  _origintestnet.chain,
   _osmosistestnet.chain,
   _ozonetestnet.chain,
   _pelltestnet.chain,
