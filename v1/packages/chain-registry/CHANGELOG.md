@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.69.733](https://github.com/hyperweb-io/chain-registry/compare/chain-registry@1.69.732...chain-registry@1.69.733) (2026-12-21)
+
+**Note:** Version bump only for package chain-registry
+
 ## [1.69.732](https://github.com/hyperweb-io/chain-registry/compare/chain-registry@1.69.731...chain-registry@1.69.732) (2026-12-14)
 
 **Note:** Version bump only for package chain-registry

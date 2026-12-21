@@ -1,6 +1,6 @@
 {
   "name": "@chain-registry/assets",
-  "version": "1.70.732",
+  "version": "1.70.733",
   "description": "Chain Registry Asset Lists",
   "author": "Dan Lynch <pyramation@gmail.com>",
   "homepage": "https://github.com/hyperweb-io/chain-registry",
@@ -30,7 +30,7 @@
   },
   "devDependencies": {
     "@chain-registry/utils": "^1.51.451",
-    "chain-registry": "^1.69.732"
+    "chain-registry": "^1.69.733"
   },
   "dependencies": {
     "@chain-registry/types": "^0.50.451"
