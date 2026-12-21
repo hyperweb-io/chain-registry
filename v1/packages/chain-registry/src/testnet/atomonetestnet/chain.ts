@@ -86,6 +86,10 @@ const info: Chain = {
       {
         address: 'https://atomone-testnet-rpc.kynraze.com',
         provider: 'Kynraze'
+      },
+      {
+        address: 'https://atomone.rpc.t.anode.team',
+        provider: 'ANODE.TEAM'
       }
     ],
     rest: [
@@ -108,6 +112,10 @@ const info: Chain = {
       {
         address: 'https://atomone-testnet-api.kynraze.com',
         provider: 'Kynraze'
+      },
+      {
+        address: 'https://atomone.api.t.anode.team',
+        provider: 'ANODE.TEAM'
       }
     ],
     grpc: [
@@ -130,6 +138,10 @@ const info: Chain = {
       {
         address: 'https://atomone-testnet-grpc.kynraze.com',
         provider: 'Kynraze'
+      },
+      {
+        address: 'atomone.grpc.t.anode.team:443',
+        provider: 'ANODE.TEAM'
       }
     ]
   },
@@ -181,6 +193,12 @@ const info: Chain = {
       validator_page: 'https://explorer.hazennetworksolutions.com/atomone-testnet/validator/?address=${validatorAddress}',
       proposal_page: 'https://explorer.hazennetworksolutions.com/atomone-testnet/proposal/?id=${proposalId}',
       block_page: 'https://explorer.hazennetworksolutions.com/atomone-testnet/block/?height=${blockHeight}'
+    },
+    {
+      kind: 'ANODE.TEAM',
+      url: 'https://explorer.anode.team/test/atomone/',
+      tx_page: 'https://explorer.anode.team/test/atomone/tx/${txHash}/',
+      account_page: 'https://explorer.anode.team/test/atomone/account/${accountAddress}/'
     }
   ],
   images: [{

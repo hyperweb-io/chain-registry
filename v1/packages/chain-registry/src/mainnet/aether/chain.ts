@@ -70,6 +70,10 @@ const info: Chain = {
         address: 'https://rpc.aethchain.org',
         provider: 'Aether'
       }],
+    rest: [{
+        address: 'https://rest.aethchain.org',
+        provider: 'Aether'
+      }],
     grpc: [{
         address: 'grpc.aethchain.org:443',
         provider: 'Aether'

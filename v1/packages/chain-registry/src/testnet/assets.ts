@@ -60,6 +60,7 @@ import * as _iopntestnet from './iopntestnet';
 import * as _jackaltestnet from './jackaltestnet';
 import * as _jackaltestnet2 from './jackaltestnet2';
 import * as _junotestnet from './junotestnet';
+import * as _kaptratestnet from './kaptratestnet';
 import * as _kichaintestnet from './kichaintestnet';
 import * as _kiiorotestnet from './kiiorotestnet';
 import * as _kimanetworktestnet from './kimanetworktestnet';
@@ -91,6 +92,7 @@ import * as _nomictestnet from './nomictestnet';
 import * as _nvnmchaintestnet from './nvnmchaintestnet';
 import * as _nyxtestnet from './nyxtestnet';
 import * as _okp4testnet from './okp4testnet';
+import * as _origintestnet from './origintestnet';
 import * as _osmosistestnet from './osmosistestnet';
 import * as _ozonetestnet from './ozonetestnet';
 import * as _pelltestnet from './pelltestnet';
@@ -214,6 +216,7 @@ const assets: AssetList[] = [
   _jackaltestnet.assets,
   _jackaltestnet2.assets,
   _junotestnet.assets,
+  _kaptratestnet.assets,
   _kichaintestnet.assets,
   _kiiorotestnet.assets,
   _kimanetworktestnet.assets,
@@ -245,6 +248,7 @@ const assets: AssetList[] = [
   _nvnmchaintestnet.assets,
   _nyxtestnet.assets,
   _okp4testnet.assets,
+  _origintestnet.assets,
   _osmosistestnet.assets,
   _ozonetestnet.assets,
   _pelltestnet.assets,
